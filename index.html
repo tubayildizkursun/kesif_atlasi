@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Türkiye Yüzyılı Maarif Modeli – 6. Sınıf Etkileşimli Öğrenme Haritası (Tekirdağ &amp; Ankara)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+  <div class="error-banner" id="error-banner" role="alert"></div>
+
+  <!-- QR Kod İlk Açılış Modalı -->
+  <div id="welcome-overlay">
+    <div class="welcome-card">
+      <div class="welcome-badge">Türkiye Yüzyılı Maarif Modeli</div>
+      <h1>6. Sınıf Etkileşimli Öğrenme Haritası</h1>
+      <p>Tekirdağ ve Ankara saha gözlem noktalarını keşfetmek için il, ilçe, sınıf ve ders seçiniz.</p>
+
+      <div class="select-row">
+        <div>
+          <label for="initial-city-select">İl *</label>
+          <select id="initial-city-select" class="custom-select"></select>
+        </div>
+        <div>
+          <label for="initial-district-select">İlçe *</label>
+          <select id="initial-district-select" class="custom-select"></select>
+        </div>
+      </div>
+
+      <div class="select-row">
+        <div>
+          <label for="initial-grade-select">Sınıf *</label>
+          <select id="initial-grade-select" class="custom-select"></select>
+        </div>
+        <div>
+          <label for="initial-lesson-select">Ders *</label>
+          <select id="initial-lesson-select" class="custom-select"></select>
+        </div>
+      </div>
+
+      <div class="welcome-error" id="welcome-error" role="alert"></div>
+      <button type="button" id="explore-btn" class="start-btn is-incomplete">Haritayı Keşfet</button>
+    </div>
+  </div>
+
+  <!-- Üst Filtre Kontrol Çubuğu -->
+  <div class="floating-control hidden" id="top-control">
+    <div class="filter-pill">
+      <span>İl:</span>
+      <select id="floating-city-select" aria-label="İl seçimi"></select>
+    </div>
+    <div class="filter-pill">
+      <span>İlçe:</span>
+      <select id="floating-district-select" aria-label="İlçe seçimi"></select>
+    </div>
+    <div class="filter-pill">
+      <span>Sınıf:</span>
+      <select id="floating-grade-select" aria-label="Sınıf seçimi"></select>
+    </div>
+    <div class="filter-pill">
+      <span>Ders:</span>
+      <select id="floating-lesson-select" aria-label="Ders seçimi"></select>
+    </div>
+    <div class="filter-pill topic-pill">
+      <span>Konu:</span>
+      <select id="floating-topic-select" aria-label="Konu seçimi"></select>
+    </div>
+  </div>
+
+  <!-- Sol Alt Lejant -->
+  <div class="map-legend hidden" id="map-legend">
+    <div class="legend-item"><span class="legend-dot blue"></span> Keşfedilmeyi Bekliyor</div>
+    <div class="legend-item"><span class="legend-dot partial"></span> Kısmen Çözüldü</div>
+    <div class="legend-item"><span class="legend-dot green"></span> Tüm Rozetler Kazanıldı</div>
+    <div class="legend-divider"></div>
+    <div class="legend-item">
+      <span class="legend-icon-badge">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+        </svg>
+      </span>
+      Disiplinler Arası (Çoklu) Nokta
+    </div>
+  </div>
+
+  <div class="empty-toast" id="empty-toast">Seçilen kriterlere uygun öğrenme noktası bulunamadı.</div>
+
+  <!-- Bağımsız Mobil Alt Çekmece (Bottom Sheet) -->
+  <div id="mobile-sheet-backdrop"></div>
+  <div id="mobile-bottom-sheet" role="dialog" aria-modal="true" aria-label="Gözlem noktası detayları">
+    <div class="sheet-header no-print">
+      <button type="button" class="sheet-print-btn" id="sheet-print-btn" aria-label="Yazdır">🖨️ Yazdır</button>
+      <div class="sheet-drag-bar"></div>
+      <button type="button" class="sheet-close-btn" id="sheet-close-btn" aria-label="Kapat">&times;</button>
+    </div>
+    <div id="mobile-sheet-body"></div>
+  </div>
+
+  <!-- Masaüstü: Soldan Açılan Bilgi Paneli -->
+  <aside id="side-panel" aria-label="Gözlem noktası detayları">
+    <div class="side-panel-header no-print">
+      <span class="side-panel-title">Saha Gözlem Noktası</span>
+      <div class="side-panel-actions">
+        <button type="button" class="panel-btn" id="side-panel-print-btn">🖨️ Yazdır</button>
+        <button type="button" class="panel-btn panel-btn-icon" id="side-panel-close-btn" aria-label="Paneli kapat">&times;</button>
+      </div>
+    </div>
+    <div id="side-panel-body"></div>
+  </aside>
+
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
