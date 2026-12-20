@@ -343,12 +343,25 @@
     "city": "Ankara",
     "district": "Mamak",
     "name": "Ali Kuşçu Gökbilim Merkezi",
-    "address": "Misket Mah., Ali Kuşçu Parkı İçi, 627. Cad. No:3",
-    "hours": "Grup ziyaretleri ve planetaryum gösterimleri için önceden randevu alınması önerilir",
-    "latitude": 39.9253,
-    "longitude": 32.9172,
+    "address": "Akşemsettin Mah., Mamak",
+    "hours": "Kurum ziyaret takvimine göre açık (Grup ziyaretleri için önceden randevu/izin alınmalıdır)",
+    "latitude": 39.9149,
+    "longitude": 32.9288,
     "grades": [6],
-    "description": "Planetaryum gösterimleri ve astronomi modelleriyle Güneş Sistemi, gezegenler ve tutulma olaylarının gözlemlendiği bilim merkezidir."
+    "description": "Planetaryum gösterileri ve Güneş Sistemi modelleri üzerinden gezegenlerin büyüklük, yapı ve konum özelliklerinin incelendiği gökbilim merkezidir."
+  },
+  {
+    "id": "ank-kreiken-rasathanesi",
+    "published": true,
+    "city": "Ankara",
+    "district": "Çankaya",
+    "name": "Ankara Üniversitesi Kreiken Rasathanesi",
+    "address": "Ahlatlıbel, İncek Bulvarı (Ankara Üniversitesi – Tandoğan bağlantılı)",
+    "hours": "Ziyaret ve gözlem etkinlikleri için önceden kurumdan randevu/izin alınmalıdır",
+    "latitude": 39.8442,
+    "longitude": 32.7806,
+    "grades": [6],
+    "description": "Gözlem ve model etkinlikleriyle Güneş, Dünya ve Ay'ın konumları ile tutulma koşullarının incelendiği üniversite rasathanesidir."
   },
   {
     "id": "ank-feza-gursey-bilim",
@@ -356,12 +369,12 @@
     "city": "Ankara",
     "district": "Altındağ",
     "name": "Feza Gürsey Bilim Merkezi",
-    "address": "Zübeyde Hanım Mah., Kazım Karabekir Cad. (Altınpark İçi)",
-    "hours": "Ziyaret takvimine göre açık; okul grupları için önceden randevu alınması önerilir",
-    "latitude": 39.9616,
-    "longitude": 32.8749,
+    "address": "Altınpark, Aydınlıkevler Mah., Altındağ",
+    "hours": "Kurum ziyaret saatlerine göre açık (Grup ziyaretleri için önceden randevu/izin alınmalıdır)",
+    "latitude": 39.9614,
+    "longitude": 32.8781,
     "grades": [6],
-    "description": "Etkileşimli deney düzenekleriyle kuvvet-hareket ve ışık/optik konularının uygulamalı olarak keşfedildiği bilim merkezidir."
+    "description": "Etkileşimli fizik ve optik deney düzenekleriyle kuvvet-hareket ve ışığın farklı yüzeylerdeki yansıma olaylarının gözlemlendiği bilim merkezidir."
   },
   {
     "id": "ank-odtu-bilim-muzesi",
@@ -369,12 +382,12 @@
     "city": "Ankara",
     "district": "Çankaya",
     "name": "ODTÜ Bilim ve Teknoloji Müzesi",
-    "address": "Üniversiteler Mah., Dumlupınar Bulv. No:1 (ODTÜ Kampüsü)",
-    "hours": "Hafta içi randevulu ziyaret edilebilir; kampüs girişi için önceden kurum izni gerekir",
-    "latitude": 39.8878,
-    "longitude": 32.7852,
+    "address": "ODTÜ Yerleşkesi, Dumlupınar Bulvarı, Çankaya",
+    "hours": "Üniversite ve müze kabul koşullarına göre açık (Önceden randevu/izin alınmalıdır)",
+    "latitude": 39.8914,
+    "longitude": 32.7845,
     "grades": [6],
-    "description": "Tarihi ve modern teknolojik araçlar ile mühendislik düzeneklerinin sergilendiği, sürat değişimi ve ısı-malzeme ilişkisinin incelendiği müzedir."
+    "description": "Hareketli araçlar, mekanik düzenekler ve farklı malzemelerden yapılmış araç-gereçlerle sürat-hız ve genleşme-büzülme konularının incelendiği müzedir."
   },
   {
     "id": "ank-milli-botanik-bahcesi",
@@ -382,12 +395,12 @@
     "city": "Ankara",
     "district": "Çankaya",
     "name": "Türkiye Millî Botanik Bahçesi",
-    "address": "Üniversiteler Mah., Dumlupınar Bulv., 6001. Cad.",
-    "hours": "Ziyaret ve eğitim programları için önceden randevu alınması önerilir",
-    "latitude": 39.9069,
-    "longitude": 32.7382,
+    "address": "Dumlupınar Bulvarı, Eskişehir Yolu 10. km, Çankaya",
+    "hours": "Kurum ziyaret ve grup kabul koşullarına göre açık (Önceden randevu/izin alınmalıdır)",
+    "latitude": 39.9032,
+    "longitude": 32.7589,
     "grades": [6],
-    "description": "Zengin bitki koleksiyonları ve açık hava ekosistemleriyle bitkilerin büyüme, gelişme ve yaşam döngülerinin gözlemlendiği botanik bahçesidir."
+    "description": "Farklı bitki türleri, çiçek, meyve ve tohum yapıları üzerinden bitkilerin yaşam döngüsü ve üreme süreçlerinin gözlemlendiği botanik bahçesidir."
   },
   {
     "id": "ank-hacettepe-biyosfer",
@@ -395,12 +408,12 @@
     "city": "Ankara",
     "district": "Çankaya",
     "name": "Hacettepe Biyosfer Müzesi",
-    "address": "Üniversiteler Mah., 1596. Cad. No:113/1 (Beytepe Kampüsü)",
-    "hours": "Okul grupları için önceden randevu gereklidir; kampüs girişinde müze ziyareti belirtilir",
+    "address": "Hacettepe Üniversitesi Beytepe Yerleşkesi, Çankaya",
+    "hours": "Üniversite müze ziyaret takvimine göre açık (Önceden randevu/izin alınmalıdır)",
     "latitude": 39.8698,
     "longitude": 32.7351,
     "grades": [6],
-    "description": "Bitki, mantar, böcek ve hayvan örnekleriyle canlıların sınıflandırılması ve biyolojik çeşitliliğin incelendiği araştırma müzesidir."
+    "description": "Sergilenen hayvan örnekleri ve yaşam döngüsü materyalleriyle farklı hayvan gruplarının üreme, büyüme ve gelişme özelliklerinin karşılaştırıldığı müzedir."
   },
   {
     "id": "ank-alev-alatli-bilim",
@@ -408,12 +421,12 @@
     "city": "Ankara",
     "district": "Altındağ",
     "name": "Alev Alatlı Bilim Merkezi",
-    "address": "Zübeyde Hanım Mah., Başkent Millet Bahçesi İçi No:6A",
-    "hours": "Atölye ve deney düzenekleri için önceden randevu alınması önerilir",
-    "latitude": 39.9427,
-    "longitude": 32.8425,
+    "address": "Karapürçek / Altındağ",
+    "hours": "Kurum ziyaret saatlerine göre açık (Grup ziyaretleri için önceden randevu/izin alınmalıdır)",
+    "latitude": 39.9598,
+    "longitude": 32.9125,
     "grades": [6],
-    "description": "Optik aynalar, yansıma düzenekleri ve elektriksel direnç deneylerinin yapılabildiği etkileşimli bilim merkezidir."
+    "description": "Ayna çeşitleri (düz, çukur, tümsek) ve ayarlanabilir direnç içeren elektrik devresi düzeneklerinin uygulamalı incelenebildiği bilim merkezidir."
   },
   {
     "id": "ank-mta-tabiat-tarihi",
@@ -421,12 +434,12 @@
     "city": "Ankara",
     "district": "Çankaya",
     "name": "Şehit Cuma Dağ Tabiat Tarihi Müzesi",
-    "address": "Üniversiteler Mah., Dumlupınar Bulv. No:139 (MTA Yerleşkesi)",
-    "hours": "Pazartesi hariç ziyaret saatlerinde açık; okul grupları için önceden randevu önerilir",
+    "address": "MTA Genel Müdürlüğü Yerleşkesi, Dumlupınar Bulvarı, Çankaya",
+    "hours": "Kurum ziyaret saatlerine göre açık (Grup ziyaretleri için önceden randevu/izin alınmalıdır)",
     "latitude": 39.9086,
     "longitude": 32.8069,
     "grades": [6],
-    "description": "Fosil, mineral ve kayaç koleksiyonlarıyla maddelerin kütle, hacim ve yoğunluk ilişkilerinin karşılaştırıldığı tabiat tarihi müzesidir."
+    "description": "Zengin mineral, kayaç ve fosil koleksiyonlarıyla maddelerin kütle-hacim ve yoğunluk ilişkilerinin değerlendirildiği tabiat tarihi müzesidir."
   },
   {
     "id": "ank-bilim-sincan",
@@ -434,12 +447,12 @@
     "city": "Ankara",
     "district": "Sincan",
     "name": "Bilim Sincan",
-    "address": "Fatih Mah., İnönü Cad. No:2 (Fuar ve Kongre Merkezi Yanı)",
-    "hours": "Atölye ve deney etkinlikleri için önceden randevu alınması önerilir",
-    "latitude": 39.9893,
-    "longitude": 32.5876,
+    "address": "Sincan Merkez, Sincan",
+    "hours": "Kurum ziyaret ve atölye takvimine göre açık (Önceden randevu/izin alınmalıdır)",
+    "latitude": 39.9672,
+    "longitude": 32.5815,
     "grades": [6],
-    "description": "Elektrik devreleri üzerinde iletken ve yalıtkan maddelerin uygulamalı olarak test edildiği bilim merkezidir."
+    "description": "Elektrik devresi deney düzenekleriyle farklı maddelerin iletkenlik ve yalıtkanlık durumlarının test edilebildiği bilim merkezidir."
   },
   {
     "id": "ank-eymir-golu",
@@ -447,12 +460,12 @@
     "city": "Ankara",
     "district": "Gölbaşı",
     "name": "Eymir Gölü",
-    "address": "Gölbaşı–Çankaya Sınırı, ODTÜ Eymir Arazisi",
-    "hours": "Açık doğa alanı; göl çevresindeki güvenli ve izinli gözlem noktaları kullanılır",
+    "address": "Gölbaşı–Çankaya (ODTÜ Eymir Gölü)",
+    "hours": "Doğal gözlem alanı; güvenli gözlem noktalarından ve ekosistem kurallarına uyularak ziyaret edilir",
     "latitude": 39.8266,
-    "longitude": 32.8290,
+    "longitude": 32.8305,
     "grades": [6],
-    "description": "Su ve kıyı ekosistemiyle bitki-hayvan etkileşimlerinin ve biyoçeşitliliğin gözlemlenebildiği doğal göl alanıdır."
+    "description": "Göl çevresindeki bitki ve hayvan türleri ile yaşam alanlarının gözlemlenerek biyoçeşitliliğin öneminin sorgulandığı doğal göl ekosistemidir."
   },
   {
     "id": "ank-mogan-golu",
@@ -460,115 +473,11 @@
     "city": "Ankara",
     "district": "Gölbaşı",
     "name": "Mogan Gölü ve Mogan Parkı",
-    "address": "Gaziosmanpaşa Mah., Mogan Gölü Kıyısı",
-    "hours": "Her gün ziyarete açık; sulak alan kıyısında güvenli yürüyüş yolları kullanılır",
-    "latitude": 39.7768,
-    "longitude": 32.7945,
+    "address": "Gölbaşı Merkez, Gölbaşı",
+    "hours": "Kamusal park ve sulak alan; güvenli gözlem noktaları kullanılmalıdır",
+    "latitude": 39.7758,
+    "longitude": 32.7931,
     "grades": [6],
-    "description": "Sulak alanların korunması ve su kaynaklarının bilinçli kullanımı konularında saha gözlemi yapılabilen göl ve rekreasyon parkıdır."
-  },
-  {
-    "id": "ank-cubuk-1-baraji",
-    "published": true,
-    "city": "Ankara",
-    "district": "Altındağ",
-    "name": "Çubuk-1 Barajı Rekreasyon Alanı",
-    "address": "Karapürçek / Çubuk Yolu Üzeri",
-    "hours": "Her gün ziyarete açık kamusal rekreasyon alanı; su kenarında güvenlik kurallarına uyulur",
-    "latitude": 39.9985,
-    "longitude": 32.9317,
-    "grades": [6],
-    "description": "Cumhuriyet döneminin ilk betonarme barajlarından biri olan, su yönetimi ve insan-çevre etkileşiminin incelendiği alandır."
-  },
-  {
-    "id": "ank-nallihan-kus-cenneti",
-    "published": true,
-    "city": "Ankara",
-    "district": "Nallıhan",
-    "name": "Nallıhan Kuş Cenneti",
-    "address": "Davutoğlan Mevkii, Sarıyar Baraj Gölü Kıyısı",
-    "hours": "Doğal yaşamı rahatsız etmeden yalnızca güvenli gözlem kuleleri ve seyir noktalarından izlenir",
-    "latitude": 40.1052,
-    "longitude": 31.6088,
-    "grades": [6],
-    "description": "Yüzlerce kuş türüne ev sahipliği yapan, sulak alan habitatı ve canlı çeşitliliğini koruma bilinci açısından önemli gözlem alanıdır."
-  },
-  {
-    "id": "ank-soguksu-milli-parki",
-    "published": true,
-    "city": "Ankara",
-    "district": "Kızılcahamam",
-    "name": "Soğuksu Millî Parkı",
-    "address": "Soğuksu Mah., Kızılcahamam",
-    "hours": "Her gün açık; orman ekosisteminde işaretli ve güvenli yürüyüş parkurları kullanılır",
-    "latitude": 40.4535,
-    "longitude": 32.6345,
-    "grades": [6],
-    "description": "Zengin çam ormanları ve yaban hayatıyla orman ekosistemi, habitat korunması ve insan etkilerinin incelendiği millî parktır."
-  },
-  {
-    "id": "ank-au-herbaryumu",
-    "published": true,
-    "city": "Ankara",
-    "district": "Yenimahalle",
-    "name": "Ankara Üniversitesi Herbaryumu",
-    "address": "Dögol Cad., Fen Fakültesi Biyoloji Bölümü (Tandoğan Yerleşkesi)",
-    "hours": "Akademik koleksiyon ziyareti için önceden bölüm izni ve randevu gereklidir",
-    "latitude": 39.9386,
-    "longitude": 32.8261,
-    "grades": [6],
-    "description": "Türkiye'nin ilk herbaryumu olarak korunan bitki örnekleri üzerinde yaprak, gövde ve kök yapılarının incelendiği koleksiyondur."
-  },
-  {
-    "id": "ank-ataturk-orman-ciftligi",
-    "published": true,
-    "city": "Ankara",
-    "district": "Yenimahalle",
-    "name": "Atatürk Orman Çiftliği",
-    "address": "Gazi Mah., Alparslan Türkeş Cad.",
-    "hours": "Ziyarete açık tarım ve rekreasyon alanı; üretim alanlarına yalnızca izinli gözlemle girilir",
-    "latitude": 39.9462,
-    "longitude": 32.8018,
-    "grades": [6],
-    "description": "Tarımsal üretim, toprak-su verimliliği ve sürdürülebilir kaynak kullanımının gözlemlendiği tarihi tarım ve yeşil alandır."
-  },
-  {
-    "id": "ank-segmenler-parki",
-    "published": true,
-    "city": "Ankara",
-    "district": "Çankaya",
-    "name": "Seğmenler Parkı",
-    "address": "Çankaya Mah., Atatürk Bulv.",
-    "hours": "24 saat açık kamusal kent parkı",
-    "latitude": 39.8975,
-    "longitude": 32.8617,
-    "grades": [6],
-    "description": "Kent merkezinde ağaç ve bitki çeşitliliğiyle yeşil alanların canlılara ve kent ekosistemine katkılarının incelendiği parktır."
-  },
-  {
-    "id": "ank-cubuk-karagol",
-    "published": true,
-    "city": "Ankara",
-    "district": "Çubuk",
-    "name": "Çubuk Karagöl Tabiat Parkı",
-    "address": "Karagöl Mevkii, Çubuk",
-    "hours": "Her gün ziyarete açık doğa alanı; göl ve orman çevresinde güvenli yürüyüş hatları kullanılır",
-    "latitude": 40.4094,
-    "longitude": 32.9125,
-    "grades": [6],
-    "description": "Krater gölü ve çam ormanlarıyla doğal yaşam alanlarının korunması ve insan etkilerinin değerlendirildiği tabiat parkıdır."
-  },
-  {
-    "id": "ank-ataturk-cocuklari-parki",
-    "published": true,
-    "city": "Ankara",
-    "district": "Yenimahalle",
-    "name": "Atatürk Çocukları Doğal Yaşam Parkı",
-    "address": "Gazi Mah., Atatürk Orman Çiftliği Arazisi",
-    "hours": "Her gün ziyarete açık kamusal doğal yaşam ve rekreasyon parkı",
-    "latitude": 39.9508,
-    "longitude": 32.8033,
-    "grades": [6],
-    "description": "Geniş yeşil alanları ve doğal yaşam bölümleriyle kentte canlı yaşam alanlarının korunmasının gözlemlendiği parktır."
+    "description": "Sulak alanın çevresel durumu, insan etkinlikleri ve olası kirlilik kaynakları gözlemlenerek koruma ve çözüm önerilerinin geliştirildiği doğal alandır."
   }
 ]

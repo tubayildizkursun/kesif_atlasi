@@ -1,0 +1,1496 @@
+[
+  {
+    "id": "dkab-1",
+    "locationId": "namik-kemal-kutuphanesi",
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "outcomeCode": "DKAB.6.1.3",
+    "unitOrTheme": "1. Ünite – Peygamber ve İlahi Kitap İnancı",
+    "outcomeText": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+    "relation": "Öğrenciler kütüphanedeki kaynaklardan dört ilahi kitabı ve gönderildikleri peygamberleri araştırır; bilgileri zaman çizelgesinde gösterir.",
+    "badgeName": "İlahi Kitaplar Araştırmacısı Rozeti",
+    "question": "Dört büyük ilahi kitap ve gönderildikleri peygamberlerle ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+    "options": [
+      "Tevrat – Hz. Davud",
+      "Zebur – Hz. Musa",
+      "İncil – Hz. İsa",
+      "Kur'an-ı Kerim – Hz. İbrahim"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "dkab-2",
+    "locationId": "rustem-pasa-camii",
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "outcomeCode": "DKAB.6.1.4",
+    "unitOrTheme": "1. Ünite – Peygamber ve İlahi Kitap İnancı",
+    "outcomeText": "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+    "relation": "Öğrenciler Felak suresini okur ve anlamını inceler; surenin mesajını günlük yaşamlarıyla ilişkilendirerek kısa bir yorum yazar.",
+    "badgeName": "Felak Suresi Yorumcusu Rozeti",
+    "question": "Felak suresinin temel mesajı aşağıdakilerden hangisidir?",
+    "options": [
+      "Yolculuk kurallarını ve yön bulmayı öğretmesi",
+      "Her türlü kötülükten ve şerden yalnızca Allah'a sığınmayı öğütlemesi",
+      "Yalnızca ticaret sözleşmelerini düzenlemesi",
+      "Sadece mevsimlerin değişimini anlatması"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "dkab-3",
+    "locationId": "rustem-pasa-camii",
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "outcomeCode": "DKAB.6.2.1",
+    "unitOrTheme": "2. Ünite – Ramazan ve Oruç",
+    "outcomeText": "Ramazan ayının oruç ve Kur'an ayı olduğunu çözümleyebilme",
+    "relation": "Ramazan ayında camide yapılan mukabele, teravih veya iftar etkinlikleri gözlemlenir; ramazanın oruç ve Kur'an ile ilişkisi açıklanır.",
+    "badgeName": "Ramazan ve Kur'an Rozeti",
+    "question": "Ramazan ayında camilerde ve evlerde bir kişinin Kur'an okuyup diğerlerinin takip etmesi geleneğine ne ad verilir?",
+    "options": [
+      "Mukabele",
+      "Fitre",
+      "İmsak",
+      "Zekât"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "dkab-4",
+    "locationId": "suleymanpasa-sosyal-hizmet",
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "outcomeCode": "DKAB.6.2.3",
+    "unitOrTheme": "2. Ünite – Ramazan ve Oruç",
+    "outcomeText": "Oruç ibadetinin insana kazandırdıklarını yapılandırabilme",
+    "relation": "Belediyenin yardım çalışmalarından örnekler incelenir; orucun sabır, paylaşma ve yardımlaşma gibi değerlerle ilişkisi açıklanır.",
+    "badgeName": "Paylaşma ve Yardımlaşma Rozeti",
+    "question": "Oruç tutan bir kişinin açlık hissini deneyimleyerek ihtiyaç sahiplerini daha iyi anlaması ve yardım çalışmalarını desteklemesi hangi değerleri güçlendirir?",
+    "options": [
+      "Bencillik ve savurganlık",
+      "Ön yargı ve rekabet",
+      "Acelecilik ve ilgisizlik",
+      "Empati, paylaşma ve yardımlaşma"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "dkab-5",
+    "locationId": "sahipsiz-hayvan-bakimevi",
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "outcomeCode": "DKAB.6.3.2",
+    "unitOrTheme": "3. Ünite – Ahlaki Davranışlar",
+    "outcomeText": "Merhametli olmayı yorumlayabilme",
+    "relation": "Hayvanların bakım ve korunma çalışmaları incelenir; merhametin hayvanlara ve doğaya karşı sorumluluk olduğu örneklerle açıklanır.",
+    "badgeName": "Merhamet Elçisi Rozeti",
+    "question": "Sahipsiz hayvanların barınma, tedavi ve beslenme ihtiyaçlarını karşılamak İslam ahlakında hangi güzel davranışın somut bir örneğidir?",
+    "options": [
+      "Kibir",
+      "Merhamet ve sorumluluk",
+      "Gösteriş",
+      "İsraf"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "dkab-6",
+    "locationId": "57-alay-anit-parki",
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "outcomeCode": "DKAB.6.3.4",
+    "unitOrTheme": "3. Ünite – Ahlaki Davranışlar",
+    "outcomeText": "Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+    "relation": "Anıttaki bilgiler incelenir; şehitlik, fedakârlık ve bağımsızlık kavramlarından hareketle vatan sevgisinin önemi açıklanır.",
+    "badgeName": "Vatan ve Fedakârlık Rozeti",
+    "question": "19. Tümen ve 57. Alay Anıt Parkı'nı ziyaret eden bir öğrenci, aşağıdaki davranışlardan hangisinin vatan sevgisinin bir gereği olduğunu çıkarır?",
+    "options": [
+      "Milletin ortak değerlerini ve bağımsızlığını korumak için çalışmak",
+      "Yalnızca kendi çıkarlarını düşünmek",
+      "Kamu mallarına özensiz davranmak",
+      "Geçmişteki fedakârlıkları önemsememek"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "dkab-7",
+    "locationId": "tekirdag-arkeoloji-muzesi",
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "outcomeCode": "DKAB.6.4.1",
+    "unitOrTheme": "4. Ünite – Peygamberliğinden Önce Hz. Muhammed",
+    "outcomeText": "Hz. Muhammed'in (sav) doğduğu çevreyi tarihsel bağlamda değerlendirebilme",
+    "relation": "Müze ve kütüphane kaynaklarından geçmişteki günlük yaşam hakkında bilgi toplanır; Hz. Muhammed'in doğduğu dönemin Arabistan'ıyla karşılaştırılır.",
+    "badgeName": "Tarihsel Bağlam Gözlemcisi Rozeti",
+    "question": "Hz. Muhammed'in (s.a.v.) doğduğu dönemde Mekke şehrinin öne çıkan özelliği aşağıdakilerden hangisidir?",
+    "options": [
+      "Deniz kıyısında büyük bir liman kenti olması",
+      "Sadece tarım ve balıkçılıkla geçinilen bir köy olması",
+      "Kâbe'nin bulunduğu önemli bir ticaret ve inanç merkezi olması",
+      "Yüksek dağların tepesinde buzullarla kaplı bir şehir olması"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "dkab-8",
+    "locationId": "namik-kemal-kutuphanesi",
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "outcomeCode": "DKAB.6.4.3",
+    "unitOrTheme": "4. Ünite – Peygamberliğinden Önce Hz. Muhammed",
+    "outcomeText": "Hz. Muhammed'in (sav) gençlik yılları hakkında verilen bilgileri yapılandırabilme",
+    "relation": "Kaynaklardan Hz. Muhammed'in gençlik yıllarındaki doğruluk, güvenilirlik ve adalet örnekleri araştırılır ve kendi yaşamlarıyla ilişkilendirilir.",
+    "badgeName": "Dürüstlük ve Güven Rozeti",
+    "question": "Hz. Muhammed'in (s.a.v.) gençlik yıllarında doğruluk ve güvenilirliği sebebiyle Mekkeliler tarafından kendisine verilen unvan hangisidir?",
+    "options": [
+      "Muhammedü'l-Emin",
+      "Hatemü'l-Enbiya",
+      "Halife",
+      "Muhacir"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "dkab-9",
+    "locationId": "rustem-pasa-camii",
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "outcomeCode": "DKAB.6.5.1",
+    "unitOrTheme": "5. Ünite – Kültürümüzdeki Dinî Motifler",
+    "outcomeText": "Geleneğimizde, edebiyatımızda ve musikimizde dinin izlerini özetleyebilme",
+    "relation": "Rüstem Paşa Külliyesi'ndeki mimari ve süsleme örnekleri incelenir; dinin kültürümüzdeki izleri gözlemlenen örneklerle açıklanır.",
+    "badgeName": "Kültürel Motif Kaşifi Rozeti",
+    "question": "Rüstem Paşa Külliyesi'nde cami, medrese ve şadırvanın bir arada bulunması ile süsleme sanatlarında hat ve tezhip görülmesi neyi kanıtlar?",
+    "options": [
+      "Sadece askeri mimarinin geliştirildiğini",
+      "Dinin mimari, sanat ve toplumsal kültür hayatımızda derin izler bıraktığını",
+      "Sanat eserlerinde yalnızca tek renk kullanıldığını",
+      "Külliyelerin yalnızca konut amaçlı inşa edildiğini"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tr-1",
+    "locationId": "namik-kemal-evi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.O.6.21",
+    "unitOrTheme": "1. Tema – Dilimizin Zenginliği",
+    "outcomeText": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme.",
+    "relation": "Sergilenen mektup, şiir, biyografi ve döneme ait metinlerden anlamı bilinmeyen kelimeler seçilir; bağlamdan tahmin edilip güncel Türkçedeki karşılıkları not edilir.",
+    "badgeName": "Söz Varlığı Dedektifi Rozeti",
+    "question": "Namık Kemal'e ait tarihi bir metinde anlamını bilmediğimiz bir kelimenin anlamını öncelikle nasıl tahmin ederiz?",
+    "options": [
+      "Kelimeyi metinden tamamen çıkarıp atarak",
+      "Kelimenin geçtiği cümle ve metindeki bağlamdan yararlanarak",
+      "Sadece kelimenin harf sayısını sayarak",
+      "Metnin başlığındaki büyük harflere bakarak"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tr-2",
+    "locationId": "namik-kemal-evi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.K.6.22",
+    "unitOrTheme": "1. Tema – Dilimizin Zenginliği",
+    "outcomeText": "Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme.",
+    "relation": "Şairin yaşamı ve eserlerinden hareketle kısa sözlü tanıtım hazırlanır; yeni öğrenilen kelime, deyim ve etkili anlatım örnekleri konuşmada kullanılır.",
+    "badgeName": "Etkili Anlatım Rozeti",
+    "question": "Sözlü tanıtımda 'Namık Kemal vatan sevgisini dile getirirken kalemiyle iz bırakmıştır.' cümlesindeki 'iz bırakmak' deyimi ne anlama gelir?",
+    "options": [
+      "Kâğıt üzerinde silik bir leke oluşturmak",
+      "Aynı metni defalarca kopyalamak",
+      "Kalıcı etki ve unutulmayacak bir başarı ortaya koymak",
+      "Kitapları rafa dizmek"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "tr-3",
+    "locationId": "namik-kemal-evi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.O.6.11",
+    "unitOrTheme": "2. Tema – Bağımsızlık Yolu",
+    "outcomeText": "Metinler arası karşılaştırma yapabilme.",
+    "relation": "İki müzedeki (Namık Kemal Evi ve Rákóczi Müzesi) biyografik anlatılar ve sergi metinleri incelenir; dönem, düşünceler, eserler ve tarihsel bağlamlar karşılaştırma tablosuna aktarılır.",
+    "badgeName": "Metinler Arası Kaşif Rozeti",
+    "question": "Namık Kemal Evi ile Rákóczi Müzesi'ndeki sergi metinlerini dönem, düşünce ve eser yönünden incelemek hangi okuma becerisine örnektir?",
+    "options": [
+      "Metinler arası karşılaştırma yapma",
+      "Yalnızca hızlı sesli okuma",
+      "Sözcük heceleme",
+      "Noktalama işareti sayma"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tr-4",
+    "locationId": "rakoczi-muzesi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.O.6.11",
+    "unitOrTheme": "2. Tema – Bağımsızlık Yolu",
+    "outcomeText": "Metinler arası karşılaştırma yapabilme.",
+    "relation": "İki müzedeki (Rákóczi Müzesi ve Namık Kemal Evi) biyografik anlatılar ve sergi metinleri incelenir; dönem, düşünceler, eserler ve tarihsel bağlamlar karşılaştırma tablosuna aktarılır.",
+    "badgeName": "Biyografi Karşılaştırıcısı Rozeti",
+    "question": "'Rákóczi de tıpkı Namık Kemal gibi vatanı için mücadele etmiş ve eserleriyle halkına umut olmuştur.' cümlesinde hangi anlam ilişkisi ağır basmaktadır?",
+    "options": [
+      "Koşul-sonuç",
+      "Pişmanlık",
+      "Abartma",
+      "Benzerlik ve karşılaştırma"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tr-5",
+    "locationId": "tekirdag-fotograf-muzesi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.O.6.7",
+    "unitOrTheme": "2. Tema – Bağımsızlık Yolu",
+    "outcomeText": "Görselle iletilen anlamı belirleyebilme.",
+    "relation": "Eski Tekirdağ fotoğraflarında kişiler, mekânlar, gündelik yaşam ve değişim işaretleri incelenir; açık bilgiler ve görsel ipuçlarından çıkarılan anlamlar ayrılır.",
+    "badgeName": "Görsel Okuma Ustası Rozeti",
+    "question": "Eski bir Tekirdağ fotoğrafında faytonları görmek ve buradan 'O dönemde motorlu taşıtlar henüz yaygın değildi.' sonucuna ulaşmak nedir?",
+    "options": [
+      "Görsel ipuçlarından hareketle çıkarım yapmak",
+      "Fotoğrafın çerçevesini ölçmek",
+      "Fotoğrafı şiire dönüştürmek",
+      "Kelime köklerini ayırmak"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tr-6",
+    "locationId": "tekirdag-arkeoloji-muzesi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.O.6.19",
+    "unitOrTheme": "3. Tema – Farklı Dünyalar",
+    "outcomeText": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme.",
+    "relation": "Sergi açıklamaları ve panolarda tanımlama, örnekleme, karşılaştırma veya sayısal veriden yararlanma gibi düşünceyi geliştirme yolları aranır.",
+    "badgeName": "Metin Çözümleyicisi Rozeti",
+    "question": "'Müzede 2024 yılında 45.000'den fazla ziyaretçi ağırlanmış, en çok ilgiyi antik sikkeler görmüştür.' cümlesinde hangi düşünceyi geliştirme yolu kullanılmıştır?",
+    "options": [
+      "Benzetme",
+      "Sayısal verilerden yararlanma",
+      "Kişileştirme",
+      "Konuşturma"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tr-7",
+    "locationId": "tekirdag-arkeoloji-muzesi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.K.6.13",
+    "unitOrTheme": "3. Tema – Farklı Dünyalar",
+    "outcomeText": "Konuşmasında sınıflandırma yapabilme.",
+    "relation": "Etnografik eserler kullanım amacı, malzeme, gündelik yaşam alanı veya kültürel işlev ölçütlerine göre gruplandırılıp kısa sözlü sunum yapılır.",
+    "badgeName": "Sınıflandırma Sunucusu Rozeti",
+    "question": "Müzedeki bakır tepsiyi, ahşap kaşığı ve kil testiyi 'yapıldıkları malzemeye göre' ayrı başlıklar altında tanıtmak hangi konuşma becerisini gösterir?",
+    "options": [
+      "Ezbere konuşma",
+      "Tekdüze okuma",
+      "Ölçüte dayalı sınıflandırma yapma",
+      "Konudan sapma"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "tr-8",
+    "locationId": "namik-kemal-kutuphanesi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.K.6.20",
+    "unitOrTheme": "4. Tema – İletişim ve Sosyal İlişkiler",
+    "outcomeText": "Hazırlıklı konuşmasını yapılandırabilme.",
+    "relation": "Tekirdağ'ın geçmişi veya kent yaşamındaki değişim üzerine arşiv kaynaklarından bilgi toplanır; giriş, gelişme ve sonuç bölümlerinden oluşan kısa konuşma planı hazırlanır.",
+    "badgeName": "Konuşma Planlayıcısı Rozeti",
+    "question": "Hazırlıklı bir konuşma planında araştırılan arşiv verilerinin ayrıntılı olarak sunulduğu ve örneklendirildiği bölüm hangisidir?",
+    "options": [
+      "Gelişme bölümü",
+      "Selamlama",
+      "Kapanış",
+      "Kaynakça"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tr-9",
+    "locationId": "yahya-kemal-kultur-merkezi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.K.6.25",
+    "unitOrTheme": "4. Tema – İletişim ve Sosyal İlişkiler",
+    "outcomeText": "Konuşmasında beden dilini ve mekânı etkili kullanabilme.",
+    "relation": "Sahne veya sunum alanında kısa bilgilendirme konuşması/canlandırma yapılır; dinleyiciye yönelme, ses, beden duruşu ve mekânı etkili kullanma gözlenir.",
+    "badgeName": "Sahne ve Beden Dili Rozeti",
+    "question": "Bir kültür merkezi sahnesinde konuşma yapan öğrencinin dinleyicilerle etkili iletişim kurması için hangisini yapması beklenir?",
+    "options": [
+      "Sürekli yere bakıp fısıltıyla konuşmak",
+      "Göz teması kurup ses tonunu ve beden duruşunu ortama göre ayarlamak",
+      "Dinleyicilere sırtını dönerek metni okumak",
+      "Aynı noktada hiç kıpırdamadan tekdüze konuşmak"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tr-10",
+    "locationId": "namik-kemal-kutuphanesi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.K.6.10",
+    "unitOrTheme": "5. Tema – Bilim ve Teknoloji",
+    "outcomeText": "Sözlü sunum yapabilme.",
+    "relation": "Kütüphane kaynaklarından Tekirdağ'da bilim, teknoloji veya kent yaşamını değiştiren bir buluş/uygulama hakkında bilgi toplanıp kaynaklara dayalı kısa sunum hazırlanır.",
+    "badgeName": "Bilim Sunucusu Rozeti",
+    "question": "Kütüphane kaynaklarından yararlanarak hazırlanan bir sunumun güvenilir olmasını sağlayan en önemli adım hangisidir?",
+    "options": [
+      "Yalnızca tahminlere yer vermek",
+      "Bilgi alınan kaynakların adlarını ve yazarlarını belirtmek",
+      "Sadece renkli başlıklar kullanmak",
+      "Kısa cümleleri tamamen kaldırmak"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tr-11",
+    "locationId": "corlu-balmumu-muzesi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.K.6.16",
+    "unitOrTheme": "6. Tema – Lider Ruhlar",
+    "outcomeText": "Değerlendirmesini sözlü olarak ifade edebilme.",
+    "relation": "Müzede temsil edilen sanat, bilim, spor, edebiyat veya toplum yaşamından kişilerin başarı öyküleri incelenir; topluma katkı, azim veya üretkenlik ölçütleriyle gerekçeli sözlü değerlendirme yapılır.",
+    "badgeName": "Gerekçeli Değerlendirici Rozeti",
+    "question": "Aşağıdaki değerlendirme cümlelerinden hangisinde bir görüş gerekçesiyle birlikte ifade edilmiştir?",
+    "options": [
+      "Bu müze Çorlu'nun merkezindedir.",
+      "Heykeller belirli bir sırayla yerleştirilmiştir.",
+      "Bu bilim insanını çok başarılı buluyorum çünkü azimle çalışarak topluma faydalı buluşlar yapmıştır.",
+      "Ziyaret saatleri salı günü başlar."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "tr-12",
+    "locationId": "tekirdag-fotograf-muzesi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.Y.6.15",
+    "unitOrTheme": "6. Tema – Lider Ruhlar",
+    "outcomeText": "Eleştirisini yazılı olarak ifade edebilme.",
+    "relation": "Sergi veya müze sunumu bilgilendiricilik, anlaşılabilirlik ve bakış açısı yönünden değerlendirilip gerekçeli kısa eleştiri metnine dönüştürülür.",
+    "badgeName": "Sergi Eleştirmeni Rozeti",
+    "question": "Yapıcı bir sergi eleştirisi metni yazarken aşağıdakilerden hangisine yer verilmesi en uygundur?",
+    "options": [
+      "Sadece kişisel öfke ve suçlamalara",
+      "Hiçbir gözleme dayanmayan genellemelere",
+      "Yalnızca fotoğraf sayılarına",
+      "Serginin hem güçlü yönlerine hem de gerekçeli geliştirme önerilerine"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tr-13",
+    "locationId": "tekirdag-arkeoloji-muzesi",
+    "subject": "Türkçe",
+    "outcomeCode": "T.Y.6.15",
+    "unitOrTheme": "6. Tema – Lider Ruhlar",
+    "outcomeText": "Eleştirisini yazılı olarak ifade edebilme.",
+    "relation": "Sergi veya müze sunumu bilgilendiricilik, anlaşılabilirlik ve bakış açısı yönünden değerlendirilip gerekçeli kısa eleştiri metnine dönüştürülür.",
+    "badgeName": "Müze İnceleme Yazarı Rozeti",
+    "question": "'Eser etiketleri açık ve anlaşılır olsa da bazı vitrinlerdeki yazı puntosunun büyütülmesi çocuk ziyaretçiler için okumayı kolaylaştıracaktır.' cümlesi nasıl bir anlatımdır?",
+    "options": [
+      "Yapıcı ve gerekçeli eleştiri",
+      "Duygusal şiir dizesi",
+      "Masal girişi",
+      "Koşulsuz övgü"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sb-1",
+    "locationId": "namik-kemal-evi",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.1.1",
+    "unitOrTheme": "1. Öğrenme Alanı – Birlikte Yaşamak",
+    "outcomeText": "Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
+    "relation": "Müzedeki yaşam öyküsünden hareketle Namık Kemal'in aile, eğitim ve edebiyat çevreleri belirlenir; rollerinin zamanla değişimi zaman şeridinde gösterilir.",
+    "badgeName": "Sosyal Roller Tarihçisi Rozeti",
+    "question": "Namık Kemal'in çocukluk yıllarında 'evlat ve öğrenci', ilerleyen yıllarda ise 'yazar, şair ve düşünür' olması aşağıdakilerden hangisini kanıtlar?",
+    "options": [
+      "İnsanların hayat boyunca yalnızca tek bir role sahip olduğunu",
+      "Bireyin dâhil olduğu grupların ve rollerinin zamanla değişebildiğini",
+      "Toplumsal rollerin doğuştan hiç değişmediğini",
+      "Eğitim hayatının rolleri etkilemediğini"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sb-2",
+    "locationId": "rakoczi-muzesi",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.1.2",
+    "unitOrTheme": "1. Öğrenme Alanı – Birlikte Yaşamak",
+    "outcomeText": "Kültürel bağlarımızın ve millî değerlerimizin toplumsal birliğe etkisini yorumlayabilme",
+    "relation": "Türk-Macar tarihî dostluğu ve kültürel etkileşim örnekleri incelenir; karşılıklı saygı ve misafirperverliğin toplumsal birliğe katkısı yorumlanır.",
+    "badgeName": "Kültürlerarası Dostluk Rozeti",
+    "question": "Rákóczi Müzesi'nde yaşatılan Türk-Macar dostluğu, toplumlar arası ilişkilerde hangi değerin önemini vurgular?",
+    "options": [
+      "Ön yargı ve ayrışma",
+      "İçe kapanıklık",
+      "Karşılıklı saygı, hoşgörü ve misafirperverlik",
+      "Sadece ekonomik rekabet"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "sb-3",
+    "locationId": "baris-ve-ozgurluk-parki",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.1.3",
+    "unitOrTheme": "1. Öğrenme Alanı – Birlikte Yaşamak",
+    "outcomeText": "Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
+    "relation": "Parkın ortak kullanımında temizlik, güvenlik ve erişilebilirlik gözlemlenir; farklı kullanıcıların ihtiyaçlarını dikkate alarak çözüm önerileri geliştirilir.",
+    "badgeName": "Ortak Yaşam Çözümcüsü Rozeti",
+    "question": "Ortak kullanılan bir parkta tekerlekli sandalyeli bireylerin rampalara rahat ulaşamaması sorununa en uygun çözüm hangisidir?",
+    "options": [
+      "Farklı kullanıcıların ihtiyaçlarını dikkate alıp erişilebilir rampalar planlamak",
+      "Engelli bireylerin parka gelmesini kısıtlamak",
+      "Parkı tamamen kapatmak",
+      "Sorunu görmezden gelmek"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sb-4",
+    "locationId": "kumbag-barbaros-kiyi",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.2.1",
+    "unitOrTheme": "2. Öğrenme Alanı – Evimiz Dünya",
+    "outcomeText": "Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
+    "relation": "Marmara Denizi kıyısındaki konum haritada gösterilir; Tekirdağ'ın çevresindeki deniz, boğaz ve illere göre göreceli konumu yön ve uzaklıklarla açıklanır.",
+    "badgeName": "Konum Kaşifi Rozeti",
+    "question": "Tekirdağ'ın Marmara Denizi kıyısında, İstanbul'un batısında ve Edirne'nin doğusunda yer alması hangi konum özelliğine örnektir?",
+    "options": [
+      "Matematik (mutlak) konum",
+      "Paralel derecesi",
+      "Saat dilimi farkı",
+      "Göreceli (özel) konum"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "sb-5",
+    "locationId": "ucmakdere-ganos",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.2.2",
+    "unitOrTheme": "2. Öğrenme Alanı – Evimiz Dünya",
+    "outcomeText": "Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
+    "relation": "Yer şekilleri, eğim ve bitki örtüsü gözlemlenir; doğal çevrenin yerleşme, ulaşım ve turizm faaliyetlerini nasıl etkilediği örneklerle açıklanır.",
+    "badgeName": "Doğa ve Beşerî Yaşam Rozeti",
+    "question": "Uçmakdere ve Ganos Dağları'nın eğimli yamaçları ile kıyıya inen rüzgâr koridorları bölgede hangi beşerî faaliyeti öne çıkarmıştır?",
+    "options": [
+      "Doğa turizmi ve yamaç paraşütü",
+      "Gemi inşa tersaneciliği",
+      "Düz ova tahıl tarımı",
+      "Hızlı tren kavşağı kurulumu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sb-6",
+    "locationId": "tekirdag-buyuksehir-belediyesi",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.4.1",
+    "unitOrTheme": "4. Öğrenme Alanı – Yaşayan Demokrasimiz",
+    "outcomeText": "Yönetimin karar alma sürecini etkileyen unsurları çözümleyebilme",
+    "relation": "Belediyenin görevleri ve kararlarını halka duyurma yolları araştırılır; vatandaş ihtiyaç ve görüşlerinin yerel yönetim kararlarına etkisi incelenir.",
+    "badgeName": "Demokratik Katılım Rozeti",
+    "question": "Vatandaşların mahallelerindeki park veya ulaşım taleplerini belediyeye ileterek kararlara yön vermesi aşağıdakilerden hangisinin örneğidir?",
+    "options": [
+      "Tek taraflı yönetim anlayışı",
+      "Demokratik katılım ve kamuoyu etkisi",
+      "Yönetimin halktan kopması",
+      "Seçimlerin önemsizleşmesi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sb-7",
+    "locationId": "baris-ve-ozgurluk-parki",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.4.2",
+    "unitOrTheme": "4. Öğrenme Alanı – Yaşayan Demokrasimiz",
+    "outcomeText": "Toplumsal düzenin sürdürülmesinde temel hak ve sorumlulukların önemini yorumlayabilme",
+    "relation": "Parkı kullanırken sahip olunan haklar ile çevreyi temiz tutma ve başkalarına saygı gösterme gibi sorumluluklar örneklerle değerlendirilir.",
+    "badgeName": "Hak ve Sorumluluk Rozeti",
+    "question": "Parkta dinlenmek ve güvenli bir ortamda oyun oynamak bir hak ise buna karşılık gelen sorumluluğumuz hangisidir?",
+    "options": [
+      "Çöpleri çimlerin üzerine bırakmak",
+      "Banklara isim kazımak",
+      "Parkı temiz tutmak ve diğer ziyaretçilere saygılı davranmak",
+      "Çiçekleri koparmak"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "sb-8",
+    "locationId": "asyaport-limani",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.5.1",
+    "unitOrTheme": "5. Öğrenme Alanı – Hayatımızdaki Ekonomi",
+    "outcomeText": "Ülkemizin kaynakları ile ekonomik faaliyetler arasındaki ilişkiyi çözümleyebilme",
+    "relation": "Limanın deniz ulaşımı ve lojistik faaliyetleri incelenir; Tekirdağ'ın coğrafi konumunun ticaret ve ekonomik faaliyetlere katkısı açıklanır.",
+    "badgeName": "Deniz Ticareti Elçisi Rozeti",
+    "question": "Asyaport Limanı'nın Tekirdağ ekonomisine ve ülkemizin dış ticaretine sağladığı en önemli katkı nedir?",
+    "options": [
+      "Uluslararası deniz ticareti ve konteyner lojistiğini güçlendirmesi",
+      "Yalnızca kış turizmini geliştirmesi",
+      "Tarımsal üretimi tamamen durdurması",
+      "Şehir içi trafik ışıklarının sayısını artırması"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sb-9",
+    "locationId": "tekirdag-yerel-pazar",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.5.2",
+    "unitOrTheme": "5. Öğrenme Alanı – Hayatımızdaki Ekonomi",
+    "outcomeText": "Ekonomik faaliyetler ve meslekler arasındaki ilişki hakkında çıkarımda bulunabilme",
+    "relation": "Üretici, esnaf, nakliyeci ve satıcıların görevleri gözlemlenir; farklı mesleklerin ürünün tüketiciye ulaşmasındaki rolü açıklanır.",
+    "badgeName": "Üretim Zinciri Gözlemcisi Rozeti",
+    "question": "Tarladaki taze sebzenin Tekirdağ yerel pazarında tüketiciye ulaşmasına kadar olan süreçte aşağıdakilerden hangisi 'dağıtım' aşamasında görev alır?",
+    "options": [
+      "Tohumu diken çiftçi",
+      "Ürünü satın alan müşteri",
+      "Yemeği pişiren aşçı",
+      "Ürünleri tarladan pazara taşıyan nakliyeci"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "sb-10",
+    "locationId": "tekirdag-yerel-pazar",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.5.3",
+    "unitOrTheme": "5. Öğrenme Alanı – Hayatımızdaki Ekonomi",
+    "outcomeText": "Tasarladığı bir ürün için yatırım ve pazarlama proje önerisi hazırlayabilme",
+    "relation": "Ürün çeşitleri, fiyat etiketleri, ambalajlar ve müşteri tercihleri incelenir; tasarlanan bir ürün için hedef kitle ve pazarlama yöntemi belirlenir.",
+    "badgeName": "Genç Girişimci Rozeti",
+    "question": "Yerel pazarda yeni bir yöresel ürün satmak isteyen bir girişimcinin pazarlama planında aşağıdakilerden hangisini ilk olarak belirlemesi gerekir?",
+    "options": [
+      "Rastgele çok yüksek bir fiyat koymayı",
+      "Hedef kitleyi ve müşterilerin ihtiyaçlarını",
+      "Ürünü etiketsiz ve bilgisiz satmayı",
+      "Hiçbir ambalaj kullanmamayı"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sb-11",
+    "locationId": "tekirdag-fotograf-muzesi",
+    "subject": "Sosyal Bilgiler",
+    "outcomeCode": "SB.6.6.1",
+    "unitOrTheme": "6. Öğrenme Alanı – Teknoloji ve Sosyal Bilimler",
+    "outcomeText": "Ulaşım ve iletişim teknolojilerindeki gelişmelerin kültürel etkileşimdeki rolünü yapılandırabilme",
+    "relation": "Geçmişe ait fotoğraflar günümüzle karşılaştırılır; ulaşım, haberleşme ve görsel kayıt teknolojilerindeki değişimin kültürel etkileşime katkısı açıklanır.",
+    "badgeName": "Teknoloji ve Kültür Rozeti",
+    "question": "Eski dönemlerdeki fotoğraf ve haberleşme araçlarıyla günümüzdeki dijital teknolojiler karşılaştırıldığında hangi sonuca ulaşılır?",
+    "options": [
+      "Kültürel etkileşim günümüzde tamamen durmuştur",
+      "İletişim ve görsel paylaşım hızlanarak toplumlar arası etkileşim artmıştır",
+      "Bilgiye ulaşmak geçmişe göre zorlaşmıştır",
+      "Ulaşım teknolojileri kültürü hiç etkilememiştir"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mat-1",
+    "locationId": "asyaport-limani",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.1.1",
+    "unitOrTheme": "Sayılar ve Nicelikler (1)",
+    "outcomeText": "Doğal sayıların çarpan ve katlarına yönelik muhakeme yapabilme.",
+    "relation": "Konteynerlerin düzenli istiflenişi incelenerek bir sıraya kaç konteyner yerleştirilebileceği ve eşit gruplara ayırma üzerinden çarpan-kat ilişkisi modellenir.",
+    "badgeName": "Çarpan ve Kat Kaptanı Rozeti",
+    "question": "Bir liman sahasında 36 konteyner, her sırada eşit sayıda olacak şekilde dizilecektir. Aşağıdakilerden hangisi bir sıradaki konteyner sayısı OLAMAZ?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "9"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mat-2",
+    "locationId": "tekirdag-sahil-yuruyus-bandi",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.1.4",
+    "unitOrTheme": "Sayılar ve Nicelikler (1)",
+    "outcomeText": "Ortak kat ve ortak böleni yorumlayabilme.",
+    "relation": "Sahil bandındaki aydınlatma direkleri ve banklar arasındaki düzenli mesafeler incelenerek ortak kat ve ortak bölen şematik olarak modellenir.",
+    "badgeName": "Ortak Kat Modelleme Rozeti",
+    "question": "Sahil bandında başlangıç noktasından itibaren her 6 metrede bir aydınlatma direği, her 10 metrede bir bank konulmuştur. Başlangıçtan sonra ilk kez kaçıncı metrede bir direk ve bir bank yan yana gelir?",
+    "options": [
+      "16 m",
+      "30 m",
+      "40 m",
+      "60 m"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mat-3",
+    "locationId": "tekirdag-yerel-pazar",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.1.7",
+    "unitOrTheme": "Sayılar ve Nicelikler (2)",
+    "outcomeText": "Kesir, ondalık ve yüzde gösterimleriyle ilgili günlük yaşam problemlerini çözebilme.",
+    "relation": "Etiketlerdeki kilogram fiyatları, tartım miktarları ve indirim oranları üzerinden kesir, ondalık ve yüzde problemleri çözülür.",
+    "badgeName": "Pazar Hesap Uzmanı Rozeti",
+    "question": "Kilogramı 80 TL olan üründen 1,5 kg alan ve etiket fiyatı üzerinden %25 indirim kazanan bir müşteri kaç TL öder?",
+    "options": [
+      "90 TL",
+      "100 TL",
+      "105 TL",
+      "120 TL"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "mat-4",
+    "locationId": "tekirdag-sahil-yuruyus-bandi",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.1.8",
+    "unitOrTheme": "Sayılar ve Nicelikler (2)",
+    "outcomeText": "Standart uzunluk ölçme birimlerini değerlendirebilme.",
+    "relation": "Kısa bir parkur adım, metre ve kilometre cinsinden ölçülür/tahmin edilir; standart uzunluk ölçme birimleri değerlendirilir.",
+    "badgeName": "Ölçme Birimi Ustası Rozeti",
+    "question": "Tekirdağ sahil yürüyüş bandında 2,4 km uzunluğundaki bir koşu parkuru kaç metredir?",
+    "options": [
+      "24 m",
+      "240 m",
+      "2400 m",
+      "24000 m"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mat-5",
+    "locationId": "tekirdag-arkeoloji-muzesi",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.2.2",
+    "unitOrTheme": "İşlemlerle Cebirsel Düşünme ve Değişimler",
+    "outcomeText": "Sayı ve şekil örüntülerini yorumlayabilme.",
+    "relation": "Müzedeki mimari süsleme, çini, taş bezeme veya tekrar eden motifler fotoğraf/çizim üzerinden kaydedilerek örüntünün kuralı ifade edilir.",
+    "badgeName": "Örüntü Çözümleyici Rozeti",
+    "question": "Müzedeki taş bezeme motifinde 1. adımda 5, 2. adımda 8, 3. adımda 11 desen taşı kullanılmıştır. Bu örüntünün n. adımındaki taş sayısını veren kural hangisidir?",
+    "options": [
+      "2n + 3",
+      "3n + 2",
+      "4n + 1",
+      "5n"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mat-6",
+    "locationId": "tekirdag-arkeoloji-muzesi",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.3.1",
+    "unitOrTheme": "Geometrik Şekiller",
+    "outcomeText": "Paralel doğrular ve bir kesenle oluşan açıları sınıflandırabilme.",
+    "relation": "Cephedeki yatay/düşey mimari çizgiler ile bunları kesen korkuluk ve dekoratif elemanlar üzerinden paralel doğrular ve kesenle oluşan açı çiftleri sınıflandırılır.",
+    "badgeName": "Paralel Açı Dedektifi Rozeti",
+    "question": "Bina cephesindeki paralel iki yatay şeridi kesen bir korkuluk çubuğu yöndeş açılar oluşturmaktadır. Bu açılardan biri 68° ise diğer yöndeş açı kaç derecedir?",
+    "options": [
+      "22°",
+      "112°",
+      "136°",
+      "68°"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "mat-7",
+    "locationId": "yahya-kemal-kultur-merkezi",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.3.3",
+    "unitOrTheme": "Geometrik Şekiller",
+    "outcomeText": "Köşegenleri birbirini ortalayan doğru parçalarını içeren dörtgenlere yönelik çıkarım yapabilme.",
+    "relation": "Pencere, kapı, tavan veya cephe çerçevelerindeki dörtgen şekillerin köşegenlerinin birbirini ortalayıp ortalamadığı geometrik modelle incelenir.",
+    "badgeName": "Dörtgen Köşegen Kaşifi Rozeti",
+    "question": "Kültür merkezinin cephesindeki dikdörtgen ve kare biçimli pencere çerçevelerinin köşegenleri için aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "options": [
+      "Köşegenler birbirini ortalar",
+      "Köşegenler hiçbir zaman kesişmez",
+      "Köşegenlerden biri diğerinin iki katıdır",
+      "Sadece bir köşegen çizilebilir"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "mat-8",
+    "locationId": "suleymanpasa-tarihi-bina",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.3.4",
+    "unitOrTheme": "Geometrik Şekiller",
+    "outcomeText": "Üçgen ve dörtgenlerin açılarıyla ilgili problemleri çözebilme.",
+    "relation": "Kapı, pencere, çatı/saçak ve cephe detaylarında görülen üçgen ve dörtgenlerin açıları kroki üzerinde belirlenerek bilinmeyen açılar hesaplanır.",
+    "badgeName": "Çokgen Açı Mimarı Rozeti",
+    "question": "Tarihi binanın saçak bölümünde yer alan üçgen şeklindeki bir süslemenin iki açısı 55° ve 65° olarak ölçülmüştür. Üçüncü açının ölçüsü kaç derecedir?",
+    "options": [
+      "50°",
+      "60°",
+      "70°",
+      "80°"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mat-9",
+    "locationId": "baris-ve-ozgurluk-parki",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.4.1",
+    "unitOrTheme": "Geometrik Nicelikler",
+    "outcomeText": "Uzunluk ve alan ölçme birimleri arasındaki ilişkilerle ilgili akıl yürütebilme.",
+    "relation": "Park içindeki belirli bir alanın uzunluk ve genişliği ölçülür; metrekare ile santimetrekare dönüşümü gerçek ölçüm üzerinden yapılır.",
+    "badgeName": "Alan Dönüşüm Uzmanı Rozeti",
+    "question": "Parktaki bir dinlenme alanının yüzölçümü 2 m² olarak ölçülmüştür. Bu alan kaç santimetrekareye (cm²) eşittir?",
+    "options": [
+      "200 cm²",
+      "2.000 cm²",
+      "20.000 cm²",
+      "200.000 cm²"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mat-10",
+    "locationId": "tekirdag-sahil-yuruyus-bandi",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.4.2",
+    "unitOrTheme": "Geometrik Nicelikler",
+    "outcomeText": "Dikdörtgen alanı bilgisini paralelkenar ve üçgen alan bağıntılarına yansıtabilme.",
+    "relation": "Dikdörtgen, üçgen ve paralelkenara benzeyen peyzaj bölümlerinin kenarları ölçülür; dikdörtgen alanından üçgen ve paralelkenar alanı kesme-birleştirme çizimleriyle açıklanır.",
+    "badgeName": "Alan Bağıntısı Kaşifi Rozeti",
+    "question": "Sahil peyzajında tabanı 8 m, bu tabana ait yüksekliği 5 m olan üçgen biçimli bir çiçek tarhının alanı kaç m²'dir?",
+    "options": [
+      "20 m²",
+      "13 m²",
+      "40 m²",
+      "26 m²"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "mat-11",
+    "locationId": "baris-ve-ozgurluk-parki",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.4.3",
+    "unitOrTheme": "Geometrik Nicelikler",
+    "outcomeText": "Geometrik şekillerin alanlarıyla modellenen gerçek yaşam problemlerini çözebilme.",
+    "relation": "Parkta kaplama, çim veya oyun alanı gibi bölümler geometrik şekillerle parçalara ayrılarak yaklaşık alan problemleri çözülür.",
+    "badgeName": "Park Alan Hesaplayıcı Rozeti",
+    "question": "Parkta 12 m × 8 m boyutlarındaki dikdörtgen oyun alanı ile tabanı 6 m, yüksekliği 4 m olan paralelkenar dinlenme alanının toplam yüzölçümü kaç m²'dir?",
+    "options": [
+      "108 m²",
+      "112 m²",
+      "120 m²",
+      "144 m²"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mat-12",
+    "locationId": "tekirdag-sahil-yuruyus-bandi",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.4.4",
+    "unitOrTheme": "Geometrik Nicelikler",
+    "outcomeText": "Çemberin uzunluğu ile çap uzunluğu arasındaki ilişkiye yönelik çıkarım yapabilme.",
+    "relation": "Dairesel biçimli bir kent mobilyasının çevresi şerit metreyle, çapı cetvelle ölçülerek çevre/çap oranının yaklaşık sabitliği üzerine çıkarım yapılır.",
+    "badgeName": "Pi ve Çember Kaşifi Rozeti",
+    "question": "Sahildeki dairesel bir peyzaj havuzunun çapı 6 m olarak ölçülmüştür. Pi (π) sayısını 3 aldığımızda havuzun çevresi yaklaşık kaç metredir?",
+    "options": [
+      "9 m",
+      "12 m",
+      "18 m",
+      "36 m"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mat-13",
+    "locationId": "tekirdag-sahil-yuruyus-bandi",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.5.1",
+    "unitOrTheme": "İstatistiksel Araştırma Süreci",
+    "outcomeText": "Kategorik veya nicel (kesikli) veri ile çalışabilme ve veriye dayalı karar verebilme.",
+    "relation": "Kısa zaman aralığında geçen bisikletli/yaya sayısı veya ulaşım türleri sayılır; sıklık tablosuna aktarılıp veriye dayalı karar yazılır.",
+    "badgeName": "Veri Toplayıcı Rozeti",
+    "question": "Sahilde 15 dakikada 28 yaya, 14 bisikletli ve 8 scooterlı sayılmıştır. Bu verilerin düzenlendiği sıklık tablosuna göre toplam kaç kişi gözlemlenmiştir?",
+    "options": [
+      "42",
+      "50",
+      "52",
+      "48"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mat-14",
+    "locationId": "tekirdag-arkeoloji-muzesi",
+    "subject": "Matematik",
+    "outcomeCode": "MAT.6.5.2",
+    "unitOrTheme": "İstatistiksel Araştırma Süreci",
+    "outcomeText": "Başkalarının oluşturduğu kategorik veya nicel veriye dayalı sonuçları tartışabilme.",
+    "relation": "Kurumun yayımladığı ziyaretçi/envanter grafiği varsa verinin gruplandırılması ve sonuçların veriyi destekleyip desteklemediği tartışılır.",
+    "badgeName": "Grafik Yorumcusu Rozeti",
+    "question": "Müzenin yayımladığı grafikte yalnızca hafta sonu ziyaretçi sayıları verilmişse, bu grafiğe bakarak hangi yorum YAPILAMAZ?",
+    "options": [
+      "Cumartesi ve Pazar günlerinden hangisinin daha kalabalık olduğu",
+      "Hafta sonu toplam ziyaretçi sayısı",
+      "Pazartesi dışındaki hafta içi günlerde gelen kesin ziyaretçi sayısı",
+      "İki hafta sonu günü arasındaki ziyaretçi farkı"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "fb-1",
+    "locationId": "kartaltepe-tabiat-parki",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.1.2.1",
+    "unitOrTheme": "1. Ünite – Güneş Sistemi ve Tutulmalar",
+    "outcomeText": "Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme.",
+    "relation": "Şehir ışıklarından uzak açık görüşlü noktada Ay'ın evreleri ve konumu kaydedilir; Güneş–Dünya–Ay hizalanması tutulma modelleriyle ilişkilendirilir.",
+    "badgeName": "Karanlık Gökyüzü Gözlemcisi Rozeti",
+    "question": "Bir Ay tutulmasının gerçekleşebilmesi için Güneş, Dünya ve Ay'ın sıralaması nasıl olmalıdır?",
+    "options": [
+      "Güneş – Ay – Dünya",
+      "Ay – Güneş – Dünya",
+      "Güneş – Dünya – Ay",
+      "Üç gök cismi dik açı oluşturmalıdır"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "fb-2",
+    "locationId": "ucmakdere-ganos",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.1.2.1",
+    "unitOrTheme": "1. Ünite – Güneş Sistemi ve Tutulmalar",
+    "outcomeText": "Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme.",
+    "relation": "Ufuk görüşü açık güvenli bir noktada Ay gözlemi yapılır; tutulmanın gerçekleşmesi için üç gök cisminin konumu model üzerinden açıklanır.",
+    "badgeName": "Tutulma Modelcisi Rozeti",
+    "question": "Güneş tutulması, Ay'ın hangi evresinde ve hangi hizalanmada gerçekleşir?",
+    "options": [
+      "Yeni Ay evresinde, Ay'ın Güneş ile Dünya arasına girmesiyle",
+      "Dolunay evresinde, Dünya'nın Güneş ile Ay arasına girmesiyle",
+      "İlk dördün evresinde",
+      "Son dördün evresinde"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "fb-3",
+    "locationId": "corlu-ters-ev",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.2.1.1",
+    "unitOrTheme": "2. Ünite – Kuvvetin Etkisinde Hareket",
+    "outcomeText": "Bir cisme etki eden aynı doğrultudaki kuvvetler arasındaki ilişkileri açıklayarak bileşke kuvveti yapılandırabilme.",
+    "relation": "Sabitlenmiş eşyalar ve eğik düzenekler incelenerek aynı doğrultudaki kuvvetlerin dengelenmesi ve bileşkesi örneklerle açıklanır.",
+    "badgeName": "Bileşke Kuvvet Uzmanı Rozeti",
+    "question": "Ters Ev'de tavana sabitlenmiş bir koltuğa aşağı yönlü 300 N yerçekimi kuvveti ve yukarı yönlü 300 N destek kuvveti etki ediyor. Bu koltuğa etki eden bileşke kuvvet kaç Newton'dur?",
+    "options": [
+      "600 N yukarı",
+      "0 N (Dengelenmiş)",
+      "300 N aşağı",
+      "600 N aşağı"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "fb-4",
+    "locationId": "asyaport-limani",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.2.1.2",
+    "unitOrTheme": "2. Ünite – Kuvvetin Etkisinde Hareket",
+    "outcomeText": "Dengelenmiş ve dengelenmemiş kuvvetlerin etkisi altındaki bir cismin hareketine yönelik deney yapabilme.",
+    "relation": "İzinli ve güvenli gözlem alanından liman araçlarının durma, hızlanma ve yük kaldırma hareketleri izlenip dengelenmiş/dengelenmemiş kuvvetlerle ilişkilendirilir.",
+    "badgeName": "Liman Kuvvet Mühendisi Rozeti",
+    "question": "Asyaport'ta bir taşıyıcı araç durgun hâlden hızlanarak ilerlemeye başladığında araç hangi kuvvetlerin etkisi altındadır?",
+    "options": [
+      "Dengelenmemiş kuvvetlerin",
+      "Bileşkesi sıfır olan kuvvetlerin",
+      "Dengelenmiş kuvvetlerin",
+      "Sadece yerçekimi kuvvetinin"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "fb-5",
+    "locationId": "murefte-bagcilik",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.3.1.1",
+    "unitOrTheme": "3. Ünite – Canlılarda Sistemler",
+    "outcomeText": "Eşeyli ve eşeysiz üremeyi karşılaştırabilme.",
+    "relation": "Bağlarda asmanın tohumla ve vejetatif yöntemlerle çoğaltılmasına ilişkin üretici anlatımı ve izinli gözlem yapılarak eşeyli ve eşeysiz üreme karşılaştırılır.",
+    "badgeName": "Üreme Biyolojisi Kaşifi Rozeti",
+    "question": "Mürefte bağlarında bir asma dalının (çelik) toprağa dikilerek ana bitkinin aynısı olan yeni bir asma yetiştirilmesi hangi üreme türüne örnektir?",
+    "options": [
+      "Tohumla üreme",
+      "Eşeyli üreme",
+      "Döllenmeyle üreme",
+      "Vejetatif (eşeysiz) üreme"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "fb-6",
+    "locationId": "kazak-golu",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.3.1.4",
+    "unitOrTheme": "3. Ünite – Canlılarda Sistemler",
+    "outcomeText": "Hayvanlarda üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme.",
+    "relation": "Su kuşları, böcekler ve diğer hayvanlar yaşam alanları rahatsız edilmeden uzaktan gözlemlenir; yaşam döngüleri ve üreme dönemleri hakkında çıkarım yapılır.",
+    "badgeName": "Yaşam Döngüsü Gözlemcisi Rozeti",
+    "question": "Kazak Gölü çevresinde yaşayan su kuşları ve böceklerin yaşam döngüleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Bu canlılar yumurta ile çoğalarak büyüme ve gelişme evrelerinden geçer",
+      "Tüm böcekler ve kuşlar doğurarak çoğalır",
+      "Su kuşları yaşamları boyunca hiç büyümez",
+      "Böceklerin yavrularının hiçbir bakım ya da evre süreci yoktur"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "fb-7",
+    "locationId": "hora-hoskoy-feneri",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.4.1.2",
+    "unitOrTheme": "4. Ünite – Işığın Yansıması ve Renkler",
+    "outcomeText": "Işığın yansımasında gelen ışın, yansıyan ışın ve yüzeyin normali arasındaki ilişkiyi kanıt kullanarak açıklayabilme.",
+    "relation": "Fener çevresinde güvenli noktada taşınabilir düz ayna, ışık kaynağı ve açıölçer ile gelen ışın, yansıyan ışın ve normal arasındaki açılar ölçülerek ilişki kanıtlanır.",
+    "badgeName": "Işık Yansıma Kanunu Rozeti",
+    "question": "Düz aynaya yüzeyin normaliyle 40° açı yaparak gelen bir ışık ışınının yansıma açısı kaç derece olur?",
+    "options": [
+      "50°",
+      "40°",
+      "80°",
+      "90°"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "fb-8",
+    "locationId": "tekirdag-bilsem",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.4.3.2",
+    "unitOrTheme": "4. Ünite – Işığın Yansıması ve Renkler",
+    "outcomeText": "Beyaz ışığın tüm ışık renklerinin bileşiminden oluştuğuna ilişkin bilimsel çıkarım yapabilme.",
+    "relation": "Prizma ve beyaz ışık kaynağı bulunan atölyede beyaz ışığın renklerine ayrılması gözlemlenerek tayf kaydedilir.",
+    "badgeName": "Işık Tayfı Kaşifi Rozeti",
+    "question": "BİLSEM atölyesinde beyaz ışık cam prizmadan geçirildiğinde renklerine ayrılması aşağıdakilerden hangisini kanıtlar?",
+    "options": [
+      "Beyaz ışığın tek bir renkten oluştuğunu",
+      "Prizmanın ışığı tamamen soğurduğunu",
+      "Beyaz ışığın farklı ışık renklerinin bileşiminden oluştuğunu",
+      "Işığın yalnızca karanlıkta yayıldığını"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "fb-9",
+    "locationId": "rustem-pasa-camii",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.5.1.1",
+    "unitOrTheme": "5. Ünite – Maddenin Ayırt Edici Özellikleri",
+    "outcomeText": "Isı etkisiyle maddelerin genleşip büzüleceğine yönelik bilimsel gözleme dayalı tahmin edebilme.",
+    "relation": "Yapıdaki taş ve metal malzemelerin birleşim noktaları gözlemlenerek sıcaklık değişimlerinin genleşme-büzülme etkisi ve derz/boşlukların işlevi değerlendirilir.",
+    "badgeName": "Genleşme ve Yapı Rozeti",
+    "question": "Tarihi taş yapılarda ve metal birleşim yerlerinde küçük derz boşlukları bırakılmasının temel bilimsel nedeni nedir?",
+    "options": [
+      "Sıcaklık değişimlerinde maddelerin genleşip büzülmesi sırasında çatlamayı önlemek",
+      "Binanın rengini değiştirmek",
+      "Işığın yapının içinden geçmesini engellemek",
+      "Taşların kütlesini sıfırlamak"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "fb-10",
+    "locationId": "kazak-golu",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.5.3.3",
+    "unitOrTheme": "5. Ünite – Maddenin Ayırt Edici Özellikleri",
+    "outcomeText": "Suyun katı ve sıvı hâllerine ait yoğunlukları karşılaştırarak bu durumun canlılar için önemi hakkında bilimsel çıkarımlar yapabilme.",
+    "relation": "Göl yüzeyinde buz oluştuğu dönemde buzun su üzerinde kalması, suyun katı ve sıvı hâllerinin yoğunluk farkıyla ve sucul canlıların yaşamıyla ilişkilendirilir.",
+    "badgeName": "Yoğunluk ve Sucul Yaşam Rozeti",
+    "question": "Kışın Kazak Gölü'nün yüzeyi donduğunda buz tabakasının suyun üzerinde kalarak alttaki canlı yaşamını korumasının nedeni nedir?",
+    "options": [
+      "Buzun yoğunluğunun sıvı sudan büyük olması",
+      "Buzun yoğunluğunun sıvı sudan küçük olması",
+      "Buzun suyu ısıtması",
+      "Suyun katı hâlinin daha ağır olması"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "fb-11",
+    "locationId": "tekirdag-bilsem",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.6.2.2",
+    "unitOrTheme": "6. Ünite – Elektriğin İletimi ve Direnç",
+    "outcomeText": "Ayarlanabilir direncin ampulün parlaklığına etkilerine yönelik bilimsel çıkarım yapabilme.",
+    "relation": "Reosta içeren düşük gerilimli devrede direnç kademeli değiştirilerek ampul parlaklığındaki değişim gözlemlenip kaydedilir.",
+    "badgeName": "Reosta ve Direnç Uzmanı Rozeti",
+    "question": "Reosta içeren basit bir elektrik devresinde devrenin direnci artırıldığında ampulün parlaklığı nasıl değişir?",
+    "options": [
+      "Parlaklık artar",
+      "Ampulün rengi maviye döner",
+      "Parlaklık hiç değişmez",
+      "Parlaklık azalır"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "fb-12",
+    "locationId": "asyaport-limani",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.6.2.2",
+    "unitOrTheme": "6. Ünite – Elektriğin İletimi ve Direnç",
+    "outcomeText": "Ayarlanabilir direncin ampulün parlaklığına etkilerine yönelik bilimsel çıkarım yapabilme.",
+    "relation": "Ziyaret izni uygunsa limandaki motor hız kontrolü veya ayarlanabilir elektrik kontrol sistemleri dışarıdan gözlemlenip reostalı örnek devreyle ilişkilendirilir.",
+    "badgeName": "Elektrik Kontrol Gözlemcisi Rozeti",
+    "question": "Elektrikli makinelerde akım şiddetini ve motor hızını kontrollü değiştirmek için reosta benzeri ayarlanabilir direnç kullanmanın amacı nedir?",
+    "options": [
+      "Güvenli ve ihtiyaca göre ayarlanabilir güç kontrolü sağlamak",
+      "Elektrik panolarını sürekli açık bırakmak",
+      "Tüm kabloları birbirine değdirmek",
+      "Elektrik akımını tamamen ortadan kaldırmak"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "fb-13",
+    "locationId": "ergene-havzasi",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.1.2",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Biyoçeşitliliği tehdit eden faktörleri araştırma verilerine dayalı tahmin edebilme.",
+    "relation": "Güvenli noktalardan havza çevresindeki insan etkileri gözlemlenir; bulgular resmî su kalitesi verileriyle karşılaştırılarak biyoçeşitliliğe yönelik tehditler tahmin edilir.",
+    "badgeName": "Havza Koruma Gözlemcisi Rozeti",
+    "question": "Ergene Havzası gibi akarsu çevrelerinde arıtılmadan bırakılan atık sular biyoçeşitliliği nasıl etkiler?",
+    "options": [
+      "Sudaki canlı türü sayısını artırır",
+      "Su kalitesini yükselterek bitkileri güçlendirir",
+      "Su kalitesini düşürerek sucul canlıların yaşam alanlarını tehdit eder",
+      "Ekosisteme hiçbir etkide bulunmaz"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "fb-14",
+    "locationId": "kumbag-barbaros-kiyi",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.2.2",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Yakın çevresindeki veya ülkemizdeki bir çevre problemine ilişkin çözüm üretebilme.",
+    "relation": "Belirlenen kıyı kesiminde atık türleri ve yoğunluğu kaydedilir; atık azaltma, bilgilendirme ve kıyı temizliği çözümleri tasarlanır.",
+    "badgeName": "Kıyı Temizliği Tasarımcısı Rozeti",
+    "question": "Kumbağ–Barbaros kıyı hattındaki plastik ve ambalaj atıklarını kalıcı biçimde azaltmak için aşağıdaki çözümlerden hangisi en etkilidir?",
+    "options": [
+      "Tek kullanımlık plastikleri azaltmak, geri dönüşümü ve kıyı temizliği bilincini yaygınlaştırmak",
+      "Atıkları denizin daha derinine atmak",
+      "Atıkları kumun altına gömmek",
+      "Sadece atıkların fotoğrafını çekip bırakmak"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ank-fb-1",
+    "locationId": "ank-ali-kuscu-gokbilim",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.1.1.1",
+    "unitOrTheme": "1. Ünite – Güneş Sistemi ve Tutulmalar",
+    "outcomeText": "Güneş Sistemi ve gezegenlerin özellikleri",
+    "relation": "Planetaryum gösterisi üzerinden Güneş, gezegenler ve uyduların konumları incelenir; Güneş Sistemi modeli oluşturularak gezegenlerin özellikleri karşılaştırılır.",
+    "badgeName": "Güneş Sistemi Modelcisi Rozeti",
+    "question": "Ali Kuşçu Gökbilim Merkezi'nde gezegenleri Güneş'e uzaklıklarına ve yapılarına göre sıralayan bir öğrenci, aşağıdaki gruplardan hangisinin 'iç (karasal) gezegenler' olduğunu belirler?",
+    "options": [
+      "Jüpiter, Satürn, Uranüs, Neptün",
+      "Merkür, Venüs, Dünya, Mars",
+      "Dünya, Jüpiter, Mars, Neptün",
+      "Merkür, Satürn, Uranüs, Dünya"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "ank-fb-2",
+    "locationId": "ank-ali-kuscu-gokbilim",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.1.2.1",
+    "unitOrTheme": "1. Ünite – Güneş Sistemi ve Tutulmalar",
+    "outcomeText": "Güneş ve Ay tutulmaları",
+    "relation": "Tutulma gösterimi veya modeli izlenir; Güneş, Dünya ve Ay'ın konumları kullanılarak tutulmanın nasıl gerçekleştiği açıklanır.",
+    "badgeName": "Planetaryum Tutulma Rozeti",
+    "question": "Tutulma modelinde Dünya'nın gölgesinin Ay üzerine düşmesiyle gözlemlenen gök olayı aşağıdakilerden hangisidir?",
+    "options": [
+      "Güneş tutulması",
+      "Mevsim değişimi",
+      "Ay tutulması",
+      "Gelgit olayı"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ank-fb-3",
+    "locationId": "ank-feza-gursey-bilim",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.2.1.1",
+    "unitOrTheme": "2. Ünite – Kuvvetin Etkisinde Hareket",
+    "outcomeText": "Bileşke kuvvet ve dengelenmiş kuvvet",
+    "relation": "Etkileşimli deney düzeneklerinde kuvvetin cisimlerin hareketine etkisi gözlemlenir; farklı yön ve büyüklükteki kuvvetlerin sonucu tartışılır.",
+    "badgeName": "Bileşke Kuvvet Kaşifi Rozeti",
+    "question": "Bir deney düzeneğinde aynı cisme doğu yönünde 18 N ve batı yönünde 12 N kuvvet uygulanmaktadır. Bu cisme etki eden bileşke kuvvet kaç Newton ve hangi yöndedir?",
+    "options": [
+      "6 N doğu yönünde",
+      "30 N doğu yönünde",
+      "6 N batı yönünde",
+      "30 N batı yönünde"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ank-fb-4",
+    "locationId": "ank-odtu-bilim-muzesi",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.2.2.1",
+    "unitOrTheme": "2. Ünite – Kuvvetin Etkisinde Hareket",
+    "outcomeText": "Sabit süratli ve sürati değişen hareket",
+    "relation": "Hareketle ilgili araç ve düzenekler incelenir; hareket örnekleri üzerinden sürat değişimi ve kuvvet-hareket ilişkisi değerlendirilir.",
+    "badgeName": "Sürat ve Hareket Analisti Rozeti",
+    "question": "Sabit süratle 120 metre yolu 10 saniyede alan bir deney aracının sürati kaç m/s'dir?",
+    "options": [
+      "10 m/s",
+      "12 m/s",
+      "20 m/s",
+      "110 m/s"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "ank-fb-5",
+    "locationId": "ank-milli-botanik-bahcesi",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.3.1.2",
+    "unitOrTheme": "3. Ünite – Canlılarda Sistemler",
+    "outcomeText": "Bitki ve hayvanlarda üreme, büyüme ve gelişme",
+    "relation": "Farklı bitki örnekleri incelenerek bitkilerin büyüme ve gelişme süreçleri gözlemlenir; bitkilerin yaşam döngüleri karşılaştırılır.",
+    "badgeName": "Botanik Yaşam Döngüsü Rozeti",
+    "question": "Çiçekli bir bitki tohumunun toprağa ekildikten sonra çimlenebilmesi için aşağıdaki koşullardan hangisi zorunlu DEĞİLDİR?",
+    "options": [
+      "Uygun sıcaklık",
+      "Su (nem)",
+      "Oksijen",
+      "Güneş ışığı"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "ank-fb-6",
+    "locationId": "ank-hacettepe-biyosfer",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.3.1.3",
+    "unitOrTheme": "3. Ünite – Canlılarda Sistemler",
+    "outcomeText": "Canlıların sınıflandırılması ve biyolojik çeşitlilik",
+    "relation": "Müzedeki bitki, mantar, böcek ve hayvan örnekleri incelenir; canlılar benzerlik ve farklılıklarına göre gruplandırılır.",
+    "badgeName": "Biyoçeşitlilik Sınıflandırıcısı Rozeti",
+    "question": "Hacettepe Biyosfer Müzesi'nde sergilenen mantar, bitki ve böcek örneklerini sınıflandıran bir öğrenci, aşağıdakilerden hangisini DOĞRU belirtmiştir?",
+    "options": [
+      "Mantarlar, bitkiler gibi kendi besinini fotosentezle üretir",
+      "Böcekler omurgalı hayvanlar grubunda yer alır",
+      "Mantarlar bitkilerden farklı bir canlı grubudur",
+      "Bitkiler ve hayvanlar aynı türdendir"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ank-fb-7",
+    "locationId": "ank-feza-gursey-bilim",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.4.1.1",
+    "unitOrTheme": "4. Ünite – Işığın Yansıması ve Renkler",
+    "outcomeText": "Işığın yansıması ve yansıma türleri",
+    "relation": "Işık ve optik düzenekleri üzerinden düzgün ve dağınık yansıma gözlemlenir; farklı yüzeylerde ışığın davranışı karşılaştırılır.",
+    "badgeName": "Yansıma Türleri Uzmanı Rozeti",
+    "question": "Düzgün yansıma ve dağınık yansıma olaylarını karşılaştıran bir öğrenci, aşağıdaki yüzeylerden hangisinde düzgün yansıma gerçekleştiğini gözlemler?",
+    "options": [
+      "Burulmuş alüminyum folyo",
+      "Pürüzsüz düz ayna",
+      "Pütürlü toprak zemin",
+      "Dalgalı deniz yüzeyi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "ank-fb-8",
+    "locationId": "ank-alev-alatli-bilim",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.4.2.1",
+    "unitOrTheme": "4. Ünite – Işığın Yansıması ve Renkler",
+    "outcomeText": "Aynalar ve ışığın yansımasının kullanım alanları",
+    "relation": "Uygun optik düzeneklerde ayna ve yansıma örnekleri incelenir; ışığın yansımasının günlük yaşam ve teknolojideki kullanımına örnekler verilir.",
+    "badgeName": "Ayna ve Optik Tasarım Rozeti",
+    "question": "Büyük mağazalarda ve otopark köşelerinde daha geniş bir alanı görebilmek için hangi ayna türü tercih edilir?",
+    "options": [
+      "Tümsek ayna",
+      "Sadece düz cam",
+      "Saydam olmayan tahta levha",
+      "Işığı soğuran siyah karton"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ank-fb-9",
+    "locationId": "ank-mta-tabiat-tarihi",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.5.3.2",
+    "unitOrTheme": "5. Ünite – Maddenin Ayırt Edici Özellikleri",
+    "outcomeText": "Yoğunluk",
+    "relation": "Sergilenen mineral ve kayaç örnekleri incelenir; farklı maddelerin kütle ve hacim özelliklerinin yoğunlukla ilişkisi üzerine karşılaştırma yapılır.",
+    "badgeName": "Mineral Yoğunluk Kaşifi Rozeti",
+    "question": "Müzede incelenen bir mineral örneğinin kütlesi 120 gram, hacmi 40 cm³ olarak ölçülmüştür. Bu mineralin yoğunluğu kaç g/cm³'tür?",
+    "options": [
+      "2 g/cm³",
+      "4 g/cm³",
+      "80 g/cm³",
+      "3 g/cm³"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "ank-fb-10",
+    "locationId": "ank-odtu-bilim-muzesi",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.5.1.1",
+    "unitOrTheme": "5. Ünite – Maddenin Ayırt Edici Özellikleri",
+    "outcomeText": "Isı iletkenliği ve genleşme",
+    "relation": "Müzede bulunan metal ve farklı malzemelerden yapılmış araçlar incelenir; malzeme seçiminin ısı iletimi ve genleşme ile ilişkisi üzerine çıkarım yapılır.",
+    "badgeName": "Isı İletimi ve Malzeme Rozeti",
+    "question": "Yemek pişirme araçlarında gövdenin metalden, tutma sapının ise plastik veya ahşaptan yapılmasının temel nedeni nedir?",
+    "options": [
+      "Metallerin ısıyı iyi, plastik ve ahşabın ise kötü iletmesi",
+      "Ahşabın metalden daha yoğun olması",
+      "Plastiğin ısıyı metalden daha hızlı iletmesi",
+      "Tüm maddelerin ısıyı eşit iletmesi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ank-fb-11",
+    "locationId": "ank-bilim-sincan",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.6.1.1",
+    "unitOrTheme": "6. Ünite – Elektriğin İletimi ve Direnç",
+    "outcomeText": "İletken ve yalıtkan maddeler",
+    "relation": "Elektrik devresi düzeneklerinde farklı maddelerin iletkenlik özellikleri gözlemlenir; iletken ve yalıtkan maddeler sınıflandırılır.",
+    "badgeName": "İletken–Yalıtkan Kaşifi Rozeti",
+    "question": "Bilim Sincan'daki test devresinde test uçları arasına aşağıdaki maddelerden hangisi bağlanırsa ampul IŞIK VERİR?",
+    "options": [
+      "Plastik cetvel",
+      "Bakır tel",
+      "Cam çubuk",
+      "Kuru tahta parçası"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "ank-fb-12",
+    "locationId": "ank-alev-alatli-bilim",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.6.2.1",
+    "unitOrTheme": "6. Ünite – Elektriğin İletimi ve Direnç",
+    "outcomeText": "Elektriksel direnç ve direnci etkileyen faktörler",
+    "relation": "Elektrik devresi deneylerinde iletkenin özellikleri değiştirilerek devredeki etkiler gözlemlenir; direnci etkileyen değişkenler tartışılır.",
+    "badgeName": "Direnç Değişkenleri Rozeti",
+    "question": "Aynı maddeden yapılmış eşit kalınlıktaki iki iletken telden daha UZUN olanının elektriksel direnci nasıldır?",
+    "options": [
+      "Daha küçüktür",
+      "Sıfıra eşittir",
+      "Daha büyüktür",
+      "Uzunluk direnci etkilemez"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ank-fb-13",
+    "locationId": "ank-eymir-golu",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.1.1",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Biyoçeşitlilik ve ekosistem",
+    "relation": "Göl çevresindeki bitki ve hayvanlar gözlemlenir; canlıların yaşam alanları ve ekosistemdeki ilişkiler not edilir.",
+    "badgeName": "Eymir Ekosistem Gözlemcisi Rozeti",
+    "question": "Bir göl ekosisteminde bitkilerin, balıkların, kuşların ve suyun bir arada uyum içinde bulunması neyi ifade eder?",
+    "options": [
+      "Canlıların çevrelerinden tamamen bağımsız olduğunu",
+      "Canlı ve cansız unsurların birbirleriyle etkileşim hâlinde olduğunu",
+      "Ekosistemde sadece bitkilerin önem taşıdığını",
+      "Su kaynaklarının biyoçeşitliliği etkilemediğini"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "ank-fb-14",
+    "locationId": "ank-mogan-golu",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.2.1",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Su kaynaklarının korunması ve suyun bilinçli kullanımı",
+    "relation": "Sulak alanın özellikleri ve çevresel etkiler gözlemlenir; su kaynaklarının korunması için alınabilecek önlemler belirlenir.",
+    "badgeName": "Su Tasarrufu Koruyucusu Rozeti",
+    "question": "Mogan Gölü gibi su kaynaklarını korumak için bireysel olarak alınabilecek en etkili önlem aşağıdakilerden hangisidir?",
+    "options": [
+      "Suyu bilinçli kullanmak ve kimyasal atıkları su ortamlarına karıştırmamak",
+      "Muslukları sürekli açık bırakmak",
+      "Ambalaj atıklarını göl kıyısına atmak",
+      "Sulak alanları tamamen kurutmak"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ank-fb-15",
+    "locationId": "ank-cubuk-1-baraji",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.2.2",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "İnsan faaliyetlerinin çevreye etkisi",
+    "relation": "Barajın su kaynaklarının yönetimindeki rolü değerlendirilir; alanın kullanımı ve çevresel etkiler gözlemlenerek sürdürülebilir kullanım önerileri geliştirilir.",
+    "badgeName": "Baraj ve Çevre Gözlemcisi Rozeti",
+    "question": "Bir baraj çevresinde rekreasyon amaçlı insan kullanımının artması sonucu oluşabilecek çevre sorunlarını önlemek için hangisi yapılmalıdır?",
+    "options": [
+      "Atık kutularını kaldırmak",
+      "Su kenarındaki ağaçları kesmek",
+      "Geri dönüşüm, bilgilendirme ve düzenli temizlik uygulamalarını artırmak",
+      "Göl çevresinde ateş yakmayı serbest bırakmak"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ank-fb-16",
+    "locationId": "ank-nallihan-kus-cenneti",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.1.2",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Sulak alanlar ve kuş çeşitliliği",
+    "relation": "Kuşlar ve sulak alan habitatı güvenli gözlem noktalarından incelenir; canlı çeşitliliğini korumanın önemi tartışılır.",
+    "badgeName": "Kuş Cenneti Gözlemcisi Rozeti",
+    "question": "Nallıhan Kuş Cenneti gibi korunan sulak alanlarda ziyaretçilerin yüksek ses çıkarmaması ve yalnızca gözlem noktalarından izleme yapmasının amacı nedir?",
+    "options": [
+      "Kuşların yuvalarını ve doğal yaşam düzenini rahatsız etmemek",
+      "Su seviyesini düşürmek",
+      "Bitkilerin büyümesini durdurmak",
+      "Gözlem süresini kısaltmak"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ank-fb-17",
+    "locationId": "ank-soguksu-milli-parki",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.1.2",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Orman ekosistemi ve habitat",
+    "relation": "Orman bitkileri ve canlıların yaşam alanları gözlemlenir; habitatın korunması ve insan etkileri üzerine saha notları tutulur.",
+    "badgeName": "Orman Habitatı Koruyucusu Rozeti",
+    "question": "Soğuksu Millî Parkı'ndaki orman ekosisteminin sürdürülebilirliği için aşağıdaki davranışlardan hangisi büyük bir TEHDİT oluşturur?",
+    "options": [
+      "İşaretli yürüyüş yollarını kullanmak",
+      "Orman alanında kontrolsüz ateş yakmak ve çöp bırakmak",
+      "Yaban hayatını uzaktan gözlemlemek",
+      "Saha notlarını deftere kaydetmek"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "ank-fb-18",
+    "locationId": "ank-au-herbaryumu",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.3.1.2",
+    "unitOrTheme": "3. Ünite – Canlılarda Sistemler",
+    "outcomeText": "Bitkilerin yapısı ve çeşitliliği",
+    "relation": "Herbaryumda korunan bitki örnekleri incelenir; yaprak, gövde ve kök gibi yapılar karşılaştırılır ve bitkilerin sınıflandırılmasına ilişkin gözlem yapılır.",
+    "badgeName": "Herbaryum Araştırmacısı Rozeti",
+    "question": "Bir bitkide kök, gövde ve yaprak gibi temel yapıların incelenmesinde aşağıdaki görev eşleştirmelerinden hangisi DOĞRUDUR?",
+    "options": [
+      "Kök: Topraktan su ve mineral alır",
+      "Yaprak: Sadece toprağa tutunmayı sağlar",
+      "Gövde: Yalnızca tohum üretir",
+      "Kök: Işığı doğrudan soğurarak besin üretir"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ank-fb-19",
+    "locationId": "ank-ataturk-orman-ciftligi",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.2.3",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Tarım, doğal kaynaklar ve sürdürülebilir üretim",
+    "relation": "Tarımsal üretim alanları ve bitki yetiştiriciliği incelenir; toprak, su ve diğer kaynakların verimli kullanımına yönelik öneriler geliştirilir.",
+    "badgeName": "Sürdürülebilir Tarım Rozeti",
+    "question": "Tarımsal üretimde su kaynaklarını daha verimli kullanmak için aşağıdaki sulama yöntemlerinden hangisi tercih edilmelidir?",
+    "options": [
+      "Suyu tüm araziye kontrolsüzce akıtmak",
+      "Günün en sıcak saatlerinde açık sulama yapmak",
+      "Damlama sulama gibi tasarruflu yöntemleri kullanmak",
+      "Sulama borularındaki sızıntıları onarmamak"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ank-fb-20",
+    "locationId": "ank-segmenler-parki",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.2.2",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Kent ekosistemi ve yeşil alanların önemi",
+    "relation": "Kent içindeki ağaç ve bitkiler gözlemlenir; yeşil alanların canlılara sağladığı yararlar ve kent yaşamındaki önemi değerlendirilir.",
+    "badgeName": "Kent Ekosistemi Elçisi Rozeti",
+    "question": "Seğmenler Parkı gibi kent içi yeşil alanların şehir yaşamına sağladığı en önemli ekolojik katkı aşağıdakilerden hangisidir?",
+    "options": [
+      "Hava kirliliğini artırmak",
+      "Beton yüzeyleri genişletmek",
+      "Canlıların habitatını yok etmek",
+      "Oksijen üretimi, gölgeleme ve canlılara yaşam alanı sunmak"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "ank-fb-21",
+    "locationId": "ank-cubuk-karagol",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.1.2",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Doğal yaşam alanlarının korunması",
+    "relation": "Göl ve orman çevresindeki habitat özellikleri gözlemlenir; doğal alanları korumaya yönelik davranışlar ve olası insan etkileri tartışılır.",
+    "badgeName": "Karagöl Doğa Koruyucusu Rozeti",
+    "question": "Çubuk Karagöl Tabiat Parkı'nda endemik ve yerel bitki türlerinin korunabilmesi için ziyaretçiler nasıl davranmalıdır?",
+    "options": [
+      "Bitkileri koparmamalı ve doğal ortamı bozmamalıdır",
+      "Hatıra olarak yabani çiçekleri toplamalıdır",
+      "Göl kenarına yiyecek atıkları bırakmalıdır",
+      "Belirlenen patikaların dışındaki bitki örtüsünü ezmelidir"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ank-fb-22",
+    "locationId": "ank-ataturk-cocuklari-parki",
+    "subject": "Fen Bilimleri",
+    "outcomeCode": "FB.6.7.1.2",
+    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Doğal yaşam ve canlıların korunması",
+    "relation": "Parkın doğal yaşam ve yeşil alan özellikleri incelenir; canlıların yaşam alanlarının korunmasına yönelik öneriler hazırlanır.",
+    "badgeName": "Doğal Yaşam Dostu Rozeti",
+    "question": "Atatürk Çocukları Doğal Yaşam Parkı'nda kent içi biyoçeşitliliği desteklemek için aşağıdaki uygulamalardan hangisi en uygundur?",
+    "options": [
+      "Tüm ağaçları kesip otoparka çevirmek",
+      "Yalnızca tek tip plastik süs bitkisi koymak",
+      "Farklı bitki örtüsünü, temiz su alanlarını ve güvenli yaşam alanlarını korumak",
+      "Park içinde gürültü ve ışık kirliliğini artırmak"
+    ],
+    "correctIndex": 2
+  }
+]

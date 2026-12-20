@@ -1101,35 +1101,35 @@
     "id": "ank-fb-1",
     "locationId": "ank-ali-kuscu-gokbilim",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.1.1.1",
-    "unitOrTheme": "1. Ünite – Güneş Sistemi ve Tutulmalar",
-    "outcomeText": "Güneş Sistemi ve gezegenlerin özellikleri",
-    "relation": "Planetaryum gösterisi üzerinden Güneş, gezegenler ve uyduların konumları incelenir; Güneş Sistemi modeli oluşturularak gezegenlerin özellikleri karşılaştırılır.",
-    "badgeName": "Güneş Sistemi Modelcisi Rozeti",
-    "question": "Ali Kuşçu Gökbilim Merkezi'nde gezegenleri Güneş'e uzaklıklarına ve yapılarına göre sıralayan bir öğrenci, aşağıdaki gruplardan hangisinin 'iç (karasal) gezegenler' olduğunu belirler?",
+    "outcomeCode": "FB.6.1.1",
+    "unitOrTheme": "FB6.1. Güneş Sistemi ve Tutulmalar",
+    "outcomeText": "Güneş sistemindeki gezegenleri niteliklerine göre sınıflandırabilme",
+    "relation": "Planetaryum gösterisi ve Güneş Sistemi modeli üzerinden gezegenlerin büyüklük, yapı ve konum özellikleri incelenir; gezegenler benzerlik ve farklılıklarına göre sınıflandırılır.",
+    "badgeName": "Gezegen Sınıflandırıcısı Rozeti",
+    "question": "Güneş Sistemi modelinde gezegenleri yapılarına göre sınıflandıran bir öğrenci, aşağıdakilerden hangisini 'iç (karasal) gezegenler' grubunda yer alır şeklinde belirler?",
     "options": [
       "Jüpiter, Satürn, Uranüs, Neptün",
       "Merkür, Venüs, Dünya, Mars",
-      "Dünya, Jüpiter, Mars, Neptün",
-      "Merkür, Satürn, Uranüs, Dünya"
+      "Merkür, Jüpiter, Mars, Neptün",
+      "Venüs, Dünya, Satürn, Uranüs"
     ],
     "correctIndex": 1
   },
   {
     "id": "ank-fb-2",
-    "locationId": "ank-ali-kuscu-gokbilim",
+    "locationId": "ank-kreiken-rasathanesi",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.1.2.1",
-    "unitOrTheme": "1. Ünite – Güneş Sistemi ve Tutulmalar",
-    "outcomeText": "Güneş ve Ay tutulmaları",
-    "relation": "Tutulma gösterimi veya modeli izlenir; Güneş, Dünya ve Ay'ın konumları kullanılarak tutulmanın nasıl gerçekleştiği açıklanır.",
-    "badgeName": "Planetaryum Tutulma Rozeti",
-    "question": "Tutulma modelinde Dünya'nın gölgesinin Ay üzerine düşmesiyle gözlemlenen gök olayı aşağıdakilerden hangisidir?",
+    "outcomeCode": "FB.6.1.3",
+    "unitOrTheme": "FB6.1. Güneş Sistemi ve Tutulmalar",
+    "outcomeText": "Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme",
+    "relation": "Gözlem ve model etkinliğiyle Güneş, Dünya ve Ay'ın konumları ele alınır. Tutulmaların hangi koşullarda gerçekleştiğine ilişkin çıkarım yapılır. Ziyaret öncesinde kurumdan izin/randevu alınır.",
+    "badgeName": "Rasathane Tutulma Kaşifi Rozeti",
+    "question": "Kreiken Rasathanesi'ndeki tutulma modelinde Ay'ın Güneş ile Dünya arasına girerek Dünya'nın belirli bir bölgesinde gölge oluşturması hangi olayı açıklar?",
     "options": [
-      "Güneş tutulması",
-      "Mevsim değişimi",
       "Ay tutulması",
-      "Gelgit olayı"
+      "Mevsim geçişi",
+      "Güneş tutulması",
+      "Gece ve gündüz oluşumu"
     ],
     "correctIndex": 2
   },
@@ -1137,17 +1137,17 @@
     "id": "ank-fb-3",
     "locationId": "ank-feza-gursey-bilim",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.2.1.1",
-    "unitOrTheme": "2. Ünite – Kuvvetin Etkisinde Hareket",
-    "outcomeText": "Bileşke kuvvet ve dengelenmiş kuvvet",
-    "relation": "Etkileşimli deney düzeneklerinde kuvvetin cisimlerin hareketine etkisi gözlemlenir; farklı yön ve büyüklükteki kuvvetlerin sonucu tartışılır.",
-    "badgeName": "Bileşke Kuvvet Kaşifi Rozeti",
-    "question": "Bir deney düzeneğinde aynı cisme doğu yönünde 18 N ve batı yönünde 12 N kuvvet uygulanmaktadır. Bu cisme etki eden bileşke kuvvet kaç Newton ve hangi yöndedir?",
+    "outcomeCode": "FB.6.2.2",
+    "unitOrTheme": "FB6.2. Kuvvetin Etkisinde Hareket",
+    "outcomeText": "Dengelenmiş ve dengelenmemiş kuvvetlerin etkisi altındaki bir cismin hareketine yönelik deney yapabilme",
+    "relation": "Etkileşimli deney düzeneklerinde cisimlerin hareketi gözlemlenir. Kuvvetin yönü ve büyüklüğü değiştirilerek hareket üzerindeki etkiler ölçülür ve karşılaştırılır.",
+    "badgeName": "Kuvvet ve Hareket Deneycisi Rozeti",
+    "question": "Bir deney düzeneğinde başlangıçta sabit süratle ilerleyen bir cisme etki eden kuvvetlerin bileşkesi sıfır (dengelenmiş) ise cismin hareketi nasıl devam eder?",
     "options": [
-      "6 N doğu yönünde",
-      "30 N doğu yönünde",
-      "6 N batı yönünde",
-      "30 N batı yönünde"
+      "Aynı doğrultu ve yönde sabit süratle hareketine devam eder",
+      "Aniden hızlanarak yön değiştirir",
+      "Kütlesi sıfıra düşer",
+      "Hemen geriye doğru hareket eder"
     ],
     "correctIndex": 0
   },
@@ -1155,17 +1155,17 @@
     "id": "ank-fb-4",
     "locationId": "ank-odtu-bilim-muzesi",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.2.2.1",
-    "unitOrTheme": "2. Ünite – Kuvvetin Etkisinde Hareket",
-    "outcomeText": "Sabit süratli ve sürati değişen hareket",
-    "relation": "Hareketle ilgili araç ve düzenekler incelenir; hareket örnekleri üzerinden sürat değişimi ve kuvvet-hareket ilişkisi değerlendirilir.",
-    "badgeName": "Sürat ve Hareket Analisti Rozeti",
-    "question": "Sabit süratle 120 metre yolu 10 saniyede alan bir deney aracının sürati kaç m/s'dir?",
+    "outcomeCode": "FB.6.2.3",
+    "unitOrTheme": "FB6.2. Kuvvetin Etkisinde Hareket",
+    "outcomeText": "Sürat ve hız kavramlarını karşılaştırabilme",
+    "relation": "Hareketli araç ve düzenekler incelenir. Alınan yol, yer değiştirme ve geçen süreye ilişkin örnekler üzerinden sürat ve hız kavramlarının benzerlikleri ve farklılıkları değerlendirilir.",
+    "badgeName": "Sürat ve Hız Karşılaştırıcısı Rozeti",
+    "question": "Sürat ve hız kavramlarını karşılaştıran bir öğrenci, aşağıdaki ifadelerden hangisinin DOĞRU olduğunu belirtir?",
     "options": [
-      "10 m/s",
-      "12 m/s",
-      "20 m/s",
-      "110 m/s"
+      "Sürat yönlü bir büyüklüktür, hızın yönü yoktur",
+      "Sürat alınan yolun zamana bölünmesiyle bulunur ve yönsüzdür; hız ise yer değiştirme ve yön bilgisini içerir",
+      "Sürat ve hız her durumda tamamen aynı anlama gelir",
+      "Hız hesaplanırken geçen süre dikkate alınmaz"
     ],
     "correctIndex": 1
   },
@@ -1173,17 +1173,17 @@
     "id": "ank-fb-5",
     "locationId": "ank-milli-botanik-bahcesi",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.3.1.2",
-    "unitOrTheme": "3. Ünite – Canlılarda Sistemler",
-    "outcomeText": "Bitki ve hayvanlarda üreme, büyüme ve gelişme",
-    "relation": "Farklı bitki örnekleri incelenerek bitkilerin büyüme ve gelişme süreçleri gözlemlenir; bitkilerin yaşam döngüleri karşılaştırılır.",
+    "outcomeCode": "FB.6.3.2",
+    "unitOrTheme": "FB6.3. Canlılarda Sistemler",
+    "outcomeText": "Bitkilerde üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+    "relation": "Farklı bitki türleri, çiçek, meyve ve tohum yapıları incelenir. Bitkilerin yaşam döngüsü ve üreme süreçleri gözlemlenerek büyüme ve gelişme hakkında çıkarım yapılır.",
     "badgeName": "Botanik Yaşam Döngüsü Rozeti",
-    "question": "Çiçekli bir bitki tohumunun toprağa ekildikten sonra çimlenebilmesi için aşağıdaki koşullardan hangisi zorunlu DEĞİLDİR?",
+    "question": "Çiçekli bitkilerin yaşam döngüsünde tozlaşma ve döllenme olaylarından sonra gelişerek tohumu koruyan yapı hangisidir?",
     "options": [
-      "Uygun sıcaklık",
-      "Su (nem)",
-      "Oksijen",
-      "Güneş ışığı"
+      "Kök",
+      "Yaprak sapı",
+      "Gövde kabuğu",
+      "Meyve"
     ],
     "correctIndex": 3
   },
@@ -1191,35 +1191,35 @@
     "id": "ank-fb-6",
     "locationId": "ank-hacettepe-biyosfer",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.3.1.3",
-    "unitOrTheme": "3. Ünite – Canlılarda Sistemler",
-    "outcomeText": "Canlıların sınıflandırılması ve biyolojik çeşitlilik",
-    "relation": "Müzedeki bitki, mantar, böcek ve hayvan örnekleri incelenir; canlılar benzerlik ve farklılıklarına göre gruplandırılır.",
-    "badgeName": "Biyoçeşitlilik Sınıflandırıcısı Rozeti",
-    "question": "Hacettepe Biyosfer Müzesi'nde sergilenen mantar, bitki ve böcek örneklerini sınıflandıran bir öğrenci, aşağıdakilerden hangisini DOĞRU belirtmiştir?",
+    "outcomeCode": "FB.6.3.4",
+    "unitOrTheme": "FB6.3. Canlılarda Sistemler",
+    "outcomeText": "Hayvanlarda üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+    "relation": "Sergilenen hayvan örnekleri ve yaşam döngülerine ilişkin materyaller incelenir. Farklı hayvan gruplarının üreme, büyüme ve gelişme özellikleri karşılaştırılır.",
+    "badgeName": "Biyosfer Yaşam Döngüsü Rozeti",
+    "question": "Farklı hayvan gruplarının üreme ve gelişme özelliklerini karşılaştıran bir öğrenci, yumurtadan çıkan yavrunun ana canlıya benzemeyip zamanla yapısal değişim geçirerek ergin hâle gelmesini hangi kavramla açıklar?",
     "options": [
-      "Mantarlar, bitkiler gibi kendi besinini fotosentezle üretir",
-      "Böcekler omurgalı hayvanlar grubunda yer alır",
-      "Mantarlar bitkilerden farklı bir canlı grubudur",
-      "Bitkiler ve hayvanlar aynı türdendir"
+      "Başkalaşım (metamorfoz)",
+      "Çimlenme",
+      "Fotosentez",
+      "Tozlaşma"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "ank-fb-7",
     "locationId": "ank-feza-gursey-bilim",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.4.1.1",
-    "unitOrTheme": "4. Ünite – Işığın Yansıması ve Renkler",
-    "outcomeText": "Işığın yansıması ve yansıma türleri",
-    "relation": "Işık ve optik düzenekleri üzerinden düzgün ve dağınık yansıma gözlemlenir; farklı yüzeylerde ışığın davranışı karşılaştırılır.",
-    "badgeName": "Yansıma Türleri Uzmanı Rozeti",
-    "question": "Düzgün yansıma ve dağınık yansıma olaylarını karşılaştıran bir öğrenci, aşağıdaki yüzeylerden hangisinde düzgün yansıma gerçekleştiğini gözlemler?",
+    "outcomeCode": "FB.6.4.1",
+    "unitOrTheme": "FB6.4. Işığın Yansıması ve Renkler",
+    "outcomeText": "Işığın farklı yüzeylerdeki yansıma olaylarına ilişkin bilimsel çıkarım yapabilme",
+    "relation": "Optik düzeneklerde düz ve pürüzlü yüzeylerden yansıma gözlemlenir. Düzgün ve dağınık yansıma sonuçları karşılaştırılarak yüzey özelliklerinin ışığın yansımasına etkisi açıklanır.",
+    "badgeName": "Optik Yansıma Kaşifi Rozeti",
+    "question": "Birbirine paralel gelen ışık ışınlarının pürüzlü bir yüzeye çarptıktan sonra farklı doğrultularda saçılması hangi yansıma türüne örnektir?",
     "options": [
-      "Burulmuş alüminyum folyo",
-      "Pürüzsüz düz ayna",
-      "Pütürlü toprak zemin",
-      "Dalgalı deniz yüzeyi"
+      "Düzgün yansıma",
+      "Dağınık yansıma",
+      "Tam soğurulma",
+      "Işık kırılması"
     ],
     "correctIndex": 1
   },
@@ -1227,17 +1227,17 @@
     "id": "ank-fb-8",
     "locationId": "ank-alev-alatli-bilim",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.4.2.1",
-    "unitOrTheme": "4. Ünite – Işığın Yansıması ve Renkler",
-    "outcomeText": "Aynalar ve ışığın yansımasının kullanım alanları",
-    "relation": "Uygun optik düzeneklerde ayna ve yansıma örnekleri incelenir; ışığın yansımasının günlük yaşam ve teknolojideki kullanımına örnekler verilir.",
-    "badgeName": "Ayna ve Optik Tasarım Rozeti",
-    "question": "Büyük mağazalarda ve otopark köşelerinde daha geniş bir alanı görebilmek için hangi ayna türü tercih edilir?",
+    "outcomeCode": "FB.6.4.3",
+    "unitOrTheme": "FB6.4. Işığın Yansıması ve Renkler",
+    "outcomeText": "Günlük hayattaki ayna çeşitlerine ilişkin bilimsel çıkarım yapabilme",
+    "relation": "Düz, çukur ve tümsek aynalara ilişkin düzenekler incelenir. Görüntü özellikleri karşılaştırılır ve ayna çeşitlerinin günlük yaşamda nerelerde kullanıldığına ilişkin çıkarım yapılır.",
+    "badgeName": "Ayna Çeşitleri Uzmanı Rozeti",
+    "question": "Geniş görüş alanı sağladığı ve cisimleri olduğundan küçük ama düz gösterdiği için araç yan aynaları ile otopark güvenlik köşelerinde hangi ayna türü kullanılır?",
     "options": [
       "Tümsek ayna",
-      "Sadece düz cam",
-      "Saydam olmayan tahta levha",
-      "Işığı soğuran siyah karton"
+      "Çukur ayna",
+      "Mat cam yüzey",
+      "Koyu renkli levha"
     ],
     "correctIndex": 0
   },
@@ -1245,35 +1245,35 @@
     "id": "ank-fb-9",
     "locationId": "ank-mta-tabiat-tarihi",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.5.3.2",
-    "unitOrTheme": "5. Ünite – Maddenin Ayırt Edici Özellikleri",
-    "outcomeText": "Yoğunluk",
-    "relation": "Sergilenen mineral ve kayaç örnekleri incelenir; farklı maddelerin kütle ve hacim özelliklerinin yoğunlukla ilişkisi üzerine karşılaştırma yapılır.",
-    "badgeName": "Mineral Yoğunluk Kaşifi Rozeti",
-    "question": "Müzede incelenen bir mineral örneğinin kütlesi 120 gram, hacmi 40 cm³ olarak ölçülmüştür. Bu mineralin yoğunluğu kaç g/cm³'tür?",
+    "outcomeCode": "FB.6.5.3",
+    "unitOrTheme": "FB6.5. Maddenin Ayırt Edici Özellikleri",
+    "outcomeText": "Yoğunluğa ilişkin hesaplamalar yaparak bilimsel veriye dayalı tahmin edebilme",
+    "relation": "Sergilenen mineral ve kayaç örnekleri incelenir. Örneklerin kütle ve hacim verileri/karşılaştırmalı özellikleri üzerinden yoğunluk kavramı değerlendirilir; uygun örneklerde yoğunluk hesabı yapılır.",
+    "badgeName": "Mineral Yoğunluk Hesaplayıcısı Rozeti",
+    "question": "Tabiat Tarihi Müzesi'nde incelenen bir kayaç örneğinin kütlesi 120 g, hacmi 40 cm³ olarak verilmiştir. Bu kayaç örneğinin yoğunluğu kaç g/cm³'tür?",
     "options": [
       "2 g/cm³",
       "4 g/cm³",
-      "80 g/cm³",
-      "3 g/cm³"
+      "3 g/cm³",
+      "80 g/cm³"
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "ank-fb-10",
     "locationId": "ank-odtu-bilim-muzesi",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.5.1.1",
-    "unitOrTheme": "5. Ünite – Maddenin Ayırt Edici Özellikleri",
-    "outcomeText": "Isı iletkenliği ve genleşme",
-    "relation": "Müzede bulunan metal ve farklı malzemelerden yapılmış araçlar incelenir; malzeme seçiminin ısı iletimi ve genleşme ile ilişkisi üzerine çıkarım yapılır.",
-    "badgeName": "Isı İletimi ve Malzeme Rozeti",
-    "question": "Yemek pişirme araçlarında gövdenin metalden, tutma sapının ise plastik veya ahşaptan yapılmasının temel nedeni nedir?",
+    "outcomeCode": "FB.6.5.1",
+    "unitOrTheme": "FB6.5. Maddenin Ayırt Edici Özellikleri",
+    "outcomeText": "Isı etkisiyle maddelerin genleşip büzüleceğine yönelik bilimsel gözleme dayalı tahmin edebilme",
+    "relation": "Metal ve farklı malzemelerden yapılmış araç-gereçler incelenir. Isı değişiminin malzemelerde oluşturabileceği boyut değişimleri hakkında gözleme dayalı tahminler geliştirilir.",
+    "badgeName": "Genleşme ve Büzülme Gözlemcisi Rozeti",
+    "question": "Metalden yapılmış bir köprü veya ray bağlantısında yaz aylarında sıcaklığın artmasıyla metal parçalarda hangi değişimin gerçekleşmesi beklenir?",
     "options": [
-      "Metallerin ısıyı iyi, plastik ve ahşabın ise kötü iletmesi",
-      "Ahşabın metalden daha yoğun olması",
-      "Plastiğin ısıyı metalden daha hızlı iletmesi",
-      "Tüm maddelerin ısıyı eşit iletmesi"
+      "Isı alarak hacim ve boyunun artması (genleşme)",
+      "Isı alarak küçülmesi (büzülme)",
+      "Kütlesinin yarıya inmesi",
+      "Elektriği yalıtkan hâle geçirmesi"
     ],
     "correctIndex": 0
   },
@@ -1281,215 +1281,71 @@
     "id": "ank-fb-11",
     "locationId": "ank-bilim-sincan",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.6.1.1",
-    "unitOrTheme": "6. Ünite – Elektriğin İletimi ve Direnç",
-    "outcomeText": "İletken ve yalıtkan maddeler",
-    "relation": "Elektrik devresi düzeneklerinde farklı maddelerin iletkenlik özellikleri gözlemlenir; iletken ve yalıtkan maddeler sınıflandırılır.",
-    "badgeName": "İletken–Yalıtkan Kaşifi Rozeti",
-    "question": "Bilim Sincan'daki test devresinde test uçları arasına aşağıdaki maddelerden hangisi bağlanırsa ampul IŞIK VERİR?",
+    "outcomeCode": "FB.6.6.1",
+    "unitOrTheme": "FB6.6. Elektriğin İletimi ve Direnç",
+    "outcomeText": "Maddelerin elektriği iletme durumlarını gösteren deney yapabilme",
+    "relation": "Elektrik devresi deney düzeneklerinde farklı maddeler devreye bağlanır. Ampulün yanma durumu gözlemlenerek maddeler iletken ve yalıtkan olarak sınıflandırılır.",
+    "badgeName": "İletken–Yalıtkan Deneycisi Rozeti",
+    "question": "Bilim Sincan'daki basit elektrik devresinde test uçları arasına aşağıdaki maddelerden hangisi bağlanırsa ampul IŞIK VERİR?",
     "options": [
-      "Plastik cetvel",
-      "Bakır tel",
-      "Cam çubuk",
-      "Kuru tahta parçası"
+      "Plastik çubuk",
+      "Cam levha",
+      "Kuru tahta kaşık",
+      "Bakır tel"
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "ank-fb-12",
     "locationId": "ank-alev-alatli-bilim",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.6.2.1",
-    "unitOrTheme": "6. Ünite – Elektriğin İletimi ve Direnç",
-    "outcomeText": "Elektriksel direnç ve direnci etkileyen faktörler",
-    "relation": "Elektrik devresi deneylerinde iletkenin özellikleri değiştirilerek devredeki etkiler gözlemlenir; direnci etkileyen değişkenler tartışılır.",
-    "badgeName": "Direnç Değişkenleri Rozeti",
-    "question": "Aynı maddeden yapılmış eşit kalınlıktaki iki iletken telden daha UZUN olanının elektriksel direnci nasıldır?",
+    "outcomeCode": "FB.6.6.3",
+    "unitOrTheme": "FB6.6. Elektriğin İletimi ve Direnç",
+    "outcomeText": "Ayarlanabilir direncin ampulün parlaklığına etkilerine yönelik bilimsel çıkarım yapabilme",
+    "relation": "Ayarlanabilir direnç içeren devre düzeneğinde direnç değeri değiştirilir. Ampul parlaklığındaki değişim gözlemlenerek direnç ile parlaklık arasındaki ilişki açıklanır.",
+    "badgeName": "Direnç ve Parlaklık Analisti Rozeti",
+    "question": "Ayarlanabilir direnç (reosta) bulunan bir elektrik devresinde direnç değeri AZALTILDIĞINDA ampulün parlaklığı nasıl değişir?",
     "options": [
-      "Daha küçüktür",
-      "Sıfıra eşittir",
-      "Daha büyüktür",
-      "Uzunluk direnci etkilemez"
+      "Ampulün parlaklığı azalır",
+      "Ampulün parlaklığı artar",
+      "Parlaklık hiçbir şekilde değişmez",
+      "Ampul anında söner"
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "ank-fb-13",
     "locationId": "ank-eymir-golu",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.7.1.1",
-    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
-    "outcomeText": "Biyoçeşitlilik ve ekosistem",
-    "relation": "Göl çevresindeki bitki ve hayvanlar gözlemlenir; canlıların yaşam alanları ve ekosistemdeki ilişkiler not edilir.",
-    "badgeName": "Eymir Ekosistem Gözlemcisi Rozeti",
-    "question": "Bir göl ekosisteminde bitkilerin, balıkların, kuşların ve suyun bir arada uyum içinde bulunması neyi ifade eder?",
+    "outcomeCode": "FB.6.7.1",
+    "unitOrTheme": "FB6.7. Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Biyoçeşitliliğin doğal yaşam için önemini sorgulayabilme",
+    "relation": "Göl çevresindeki bitki ve hayvan türleri ile yaşam alanları gözlemlenir. Tür çeşitliliğinin ekosistemin devamlılığı açısından önemi üzerine sorular oluşturulur ve saha notları tutulur.",
+    "badgeName": "Eymir Biyoçeşitlilik Koruyucusu Rozeti",
+    "question": "Eymir Gölü gibi bir ekosistemde bitki, balık, kuş ve böcek türlerinin çeşitliliğinin fazla olması doğal yaşam açısından ne sağlar?",
     "options": [
-      "Canlıların çevrelerinden tamamen bağımsız olduğunu",
-      "Canlı ve cansız unsurların birbirleriyle etkileşim hâlinde olduğunu",
-      "Ekosistemde sadece bitkilerin önem taşıdığını",
-      "Su kaynaklarının biyoçeşitliliği etkilemediğini"
+      "Ekosistemin dengesini korumasını ve dış etkenlere karşı daha dayanıklı olmasını",
+      "Su kaynaklarının hızla kurumasını",
+      "Besin zincirinin tamamen kopmasını",
+      "Canlıların birbirinden bağımsız hâle gelmesini"
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "ank-fb-14",
     "locationId": "ank-mogan-golu",
     "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.7.2.1",
-    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
-    "outcomeText": "Su kaynaklarının korunması ve suyun bilinçli kullanımı",
-    "relation": "Sulak alanın özellikleri ve çevresel etkiler gözlemlenir; su kaynaklarının korunması için alınabilecek önlemler belirlenir.",
-    "badgeName": "Su Tasarrufu Koruyucusu Rozeti",
-    "question": "Mogan Gölü gibi su kaynaklarını korumak için bireysel olarak alınabilecek en etkili önlem aşağıdakilerden hangisidir?",
+    "outcomeCode": "FB.6.7.4",
+    "unitOrTheme": "FB6.7. Sürdürülebilir Yaşam ve Etkileşim",
+    "outcomeText": "Yakın çevresindeki veya ülkemizdeki bir çevre problemini çözebilme",
+    "relation": "Sulak alanın çevresel durumu, insan etkinlikleri ve olası kirlilik kaynakları gözlemlenir. Belirlenen çevre sorununa yönelik uygulanabilir koruma ve çözüm önerileri geliştirilir.",
+    "badgeName": "Mogan Çevre Çözümcüsü Rozeti",
+    "question": "Mogan Gölü ve çevresindeki sulak alanda gözlemlenen plastik atık ve su kirliliği sorununu çözmek için aşağıdakilerden hangisi en uygulanabilir ve kalıcı yaklaşımdır?",
     "options": [
-      "Suyu bilinçli kullanmak ve kimyasal atıkları su ortamlarına karıştırmamak",
-      "Muslukları sürekli açık bırakmak",
-      "Ambalaj atıklarını göl kıyısına atmak",
-      "Sulak alanları tamamen kurutmak"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "ank-fb-15",
-    "locationId": "ank-cubuk-1-baraji",
-    "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.7.2.2",
-    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
-    "outcomeText": "İnsan faaliyetlerinin çevreye etkisi",
-    "relation": "Barajın su kaynaklarının yönetimindeki rolü değerlendirilir; alanın kullanımı ve çevresel etkiler gözlemlenerek sürdürülebilir kullanım önerileri geliştirilir.",
-    "badgeName": "Baraj ve Çevre Gözlemcisi Rozeti",
-    "question": "Bir baraj çevresinde rekreasyon amaçlı insan kullanımının artması sonucu oluşabilecek çevre sorunlarını önlemek için hangisi yapılmalıdır?",
-    "options": [
-      "Atık kutularını kaldırmak",
-      "Su kenarındaki ağaçları kesmek",
-      "Geri dönüşüm, bilgilendirme ve düzenli temizlik uygulamalarını artırmak",
-      "Göl çevresinde ateş yakmayı serbest bırakmak"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "ank-fb-16",
-    "locationId": "ank-nallihan-kus-cenneti",
-    "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.7.1.2",
-    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
-    "outcomeText": "Sulak alanlar ve kuş çeşitliliği",
-    "relation": "Kuşlar ve sulak alan habitatı güvenli gözlem noktalarından incelenir; canlı çeşitliliğini korumanın önemi tartışılır.",
-    "badgeName": "Kuş Cenneti Gözlemcisi Rozeti",
-    "question": "Nallıhan Kuş Cenneti gibi korunan sulak alanlarda ziyaretçilerin yüksek ses çıkarmaması ve yalnızca gözlem noktalarından izleme yapmasının amacı nedir?",
-    "options": [
-      "Kuşların yuvalarını ve doğal yaşam düzenini rahatsız etmemek",
-      "Su seviyesini düşürmek",
-      "Bitkilerin büyümesini durdurmak",
-      "Gözlem süresini kısaltmak"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "ank-fb-17",
-    "locationId": "ank-soguksu-milli-parki",
-    "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.7.1.2",
-    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
-    "outcomeText": "Orman ekosistemi ve habitat",
-    "relation": "Orman bitkileri ve canlıların yaşam alanları gözlemlenir; habitatın korunması ve insan etkileri üzerine saha notları tutulur.",
-    "badgeName": "Orman Habitatı Koruyucusu Rozeti",
-    "question": "Soğuksu Millî Parkı'ndaki orman ekosisteminin sürdürülebilirliği için aşağıdaki davranışlardan hangisi büyük bir TEHDİT oluşturur?",
-    "options": [
-      "İşaretli yürüyüş yollarını kullanmak",
-      "Orman alanında kontrolsüz ateş yakmak ve çöp bırakmak",
-      "Yaban hayatını uzaktan gözlemlemek",
-      "Saha notlarını deftere kaydetmek"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "ank-fb-18",
-    "locationId": "ank-au-herbaryumu",
-    "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.3.1.2",
-    "unitOrTheme": "3. Ünite – Canlılarda Sistemler",
-    "outcomeText": "Bitkilerin yapısı ve çeşitliliği",
-    "relation": "Herbaryumda korunan bitki örnekleri incelenir; yaprak, gövde ve kök gibi yapılar karşılaştırılır ve bitkilerin sınıflandırılmasına ilişkin gözlem yapılır.",
-    "badgeName": "Herbaryum Araştırmacısı Rozeti",
-    "question": "Bir bitkide kök, gövde ve yaprak gibi temel yapıların incelenmesinde aşağıdaki görev eşleştirmelerinden hangisi DOĞRUDUR?",
-    "options": [
-      "Kök: Topraktan su ve mineral alır",
-      "Yaprak: Sadece toprağa tutunmayı sağlar",
-      "Gövde: Yalnızca tohum üretir",
-      "Kök: Işığı doğrudan soğurarak besin üretir"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "ank-fb-19",
-    "locationId": "ank-ataturk-orman-ciftligi",
-    "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.7.2.3",
-    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
-    "outcomeText": "Tarım, doğal kaynaklar ve sürdürülebilir üretim",
-    "relation": "Tarımsal üretim alanları ve bitki yetiştiriciliği incelenir; toprak, su ve diğer kaynakların verimli kullanımına yönelik öneriler geliştirilir.",
-    "badgeName": "Sürdürülebilir Tarım Rozeti",
-    "question": "Tarımsal üretimde su kaynaklarını daha verimli kullanmak için aşağıdaki sulama yöntemlerinden hangisi tercih edilmelidir?",
-    "options": [
-      "Suyu tüm araziye kontrolsüzce akıtmak",
-      "Günün en sıcak saatlerinde açık sulama yapmak",
-      "Damlama sulama gibi tasarruflu yöntemleri kullanmak",
-      "Sulama borularındaki sızıntıları onarmamak"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "ank-fb-20",
-    "locationId": "ank-segmenler-parki",
-    "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.7.2.2",
-    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
-    "outcomeText": "Kent ekosistemi ve yeşil alanların önemi",
-    "relation": "Kent içindeki ağaç ve bitkiler gözlemlenir; yeşil alanların canlılara sağladığı yararlar ve kent yaşamındaki önemi değerlendirilir.",
-    "badgeName": "Kent Ekosistemi Elçisi Rozeti",
-    "question": "Seğmenler Parkı gibi kent içi yeşil alanların şehir yaşamına sağladığı en önemli ekolojik katkı aşağıdakilerden hangisidir?",
-    "options": [
-      "Hava kirliliğini artırmak",
-      "Beton yüzeyleri genişletmek",
-      "Canlıların habitatını yok etmek",
-      "Oksijen üretimi, gölgeleme ve canlılara yaşam alanı sunmak"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "ank-fb-21",
-    "locationId": "ank-cubuk-karagol",
-    "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.7.1.2",
-    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
-    "outcomeText": "Doğal yaşam alanlarının korunması",
-    "relation": "Göl ve orman çevresindeki habitat özellikleri gözlemlenir; doğal alanları korumaya yönelik davranışlar ve olası insan etkileri tartışılır.",
-    "badgeName": "Karagöl Doğa Koruyucusu Rozeti",
-    "question": "Çubuk Karagöl Tabiat Parkı'nda endemik ve yerel bitki türlerinin korunabilmesi için ziyaretçiler nasıl davranmalıdır?",
-    "options": [
-      "Bitkileri koparmamalı ve doğal ortamı bozmamalıdır",
-      "Hatıra olarak yabani çiçekleri toplamalıdır",
-      "Göl kenarına yiyecek atıkları bırakmalıdır",
-      "Belirlenen patikaların dışındaki bitki örtüsünü ezmelidir"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "ank-fb-22",
-    "locationId": "ank-ataturk-cocuklari-parki",
-    "subject": "Fen Bilimleri",
-    "outcomeCode": "FB.6.7.1.2",
-    "unitOrTheme": "7. Ünite – Sürdürülebilir Yaşam ve Etkileşim",
-    "outcomeText": "Doğal yaşam ve canlıların korunması",
-    "relation": "Parkın doğal yaşam ve yeşil alan özellikleri incelenir; canlıların yaşam alanlarının korunmasına yönelik öneriler hazırlanır.",
-    "badgeName": "Doğal Yaşam Dostu Rozeti",
-    "question": "Atatürk Çocukları Doğal Yaşam Parkı'nda kent içi biyoçeşitliliği desteklemek için aşağıdaki uygulamalardan hangisi en uygundur?",
-    "options": [
-      "Tüm ağaçları kesip otoparka çevirmek",
-      "Yalnızca tek tip plastik süs bitkisi koymak",
-      "Farklı bitki örtüsünü, temiz su alanlarını ve güvenli yaşam alanlarını korumak",
-      "Park içinde gürültü ve ışık kirliliğini artırmak"
+      "Atıkları göl kıyısındaki sazlıkların arasına saklamak",
+      "Kıyıdaki bilgilendirme tabelalarını kaldırmak",
+      "Atık azaltma, geri dönüşüm noktalarının artırılması ve atık suların arıtılmasına yönelik önlemler almak",
+      "Sulak alanın bir bölümünü toprakla doldurmak"
     ],
     "correctIndex": 2
   }
